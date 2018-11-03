@@ -108,14 +108,4 @@ You can use this in a several scenarios:
 
 See test [Demo.java](https://github.com/anymaker/tncomputer/blob/master/test/a2u/tn/utils/computer/Demo.java)
 
-### Simple calculating
-  It's simple and not interesting.
 
-
-### Calculation using variable data
-
-
-
-### Search in hierarchy data
-
-### Generating SQL for relational database
