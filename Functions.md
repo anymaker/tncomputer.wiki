@@ -56,7 +56,7 @@
 <table>
 <tr><td>CharAt</td><td>Return one character from position. The first position has index 0</td></tr>
 <tr><td>EndWith</td><td>Tests if string ends with the specified suffix.</td></tr>
-<tr><td>ExtractDigits</td><td></td></tr>
+<tr><td>ExtractDigits</td><td>Retrieves all digits from a string</td></tr>
 <tr><td>Format</td><td>Formats a number into a string by mask</td></tr>
 <tr><td>IndexOf</td><td>Returns the index within string of the first occurrence of the specified substring.</td></tr>
 <tr><td>IsBlank</td><td>Checks if string contain only whitespace characters or null</td></tr>
@@ -73,8 +73,6 @@
 <tr><td>Substring</td><td>Returns a string that is a substring of this string.</td></tr>
 <tr><td>Trim</td><td>Returns a string whose value is this string, with any leading and trailing</td></tr>
 <tr><td>TrimToNull</td><td>Returns a string without leading and trailing space or null if string is empty</td></tr>
-<tr><td>AddWeeks</td><td></td></tr>
-<tr><td>AddWeeks</td><td></td></tr>
 </table>
 
 
