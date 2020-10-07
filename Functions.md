@@ -53,6 +53,7 @@
 </table>
 
 ## String Functions
+<table>
 <tr><td>CharAt</td><td>Return one character from position. The first position has index 0</td></tr>
 <tr><td>EndWith</td><td>Tests if string ends with the specified suffix.</td></tr>
 <tr><td>ExtractDigits</td><td></td></tr>
@@ -74,7 +75,7 @@
 <tr><td>TrimToNull</td><td>Returns a string without leading and trailing space or null if string is empty</td></tr>
 <tr><td>AddWeeks</td><td></td></tr>
 <tr><td>AddWeeks</td><td></td></tr>
-
+</table>
 
 
 
