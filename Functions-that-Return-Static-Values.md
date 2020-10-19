@@ -1,13 +1,13 @@
 # Functions that Return Static Values
 
 <table>
-<tr><td>[[Null|Functions-that-Return-Static-Values#vnull]]</td><td>Return null value</td></tr>
-<tr><td>[[Nil|#Nil]]</td><td>Return null value such as Null. Use it when you can't save "null" in interface</td></tr>
-<tr><td>True </td><td>Return boolean value 'true'</td></tr>
-<tr><td>False</td><td>Return boolean value 'false'</td></tr>
+<tr><td>[[Null|Functions-that-Return-Static-Values#null]]</td><td>Return null value</td></tr>
+<tr><td>[[Nil|Functions-that-Return-Static-Values#nil]]</td><td>Return null value such as Null. Use it when you can't save "null" in interface</td></tr>
+<tr><td>[[True|Functions-that-Return-Static-Values#true]]</td><td>Return boolean value 'true'</td></tr>
+<tr><td>[[False|Functions-that-Return-Static-Values#false]]</td><td>Return boolean value 'false'</td></tr>
 </table>
 
-## <a name="vnull"></a>Null
+## <a name="null"></a>Null
 This function returns null
 ```java
 System.out.println(engine.calc("null"));
@@ -19,10 +19,10 @@ null
 true
 ```
 
-## Nil
+## <a name="nil"></a>Nil
 Return null value such as Null. Use it when you can't save "null" in interface.
 
-## True
+## <a name="true">True
 Return boolean value 'true'
 ```java
 System.out.println(engine.calc("true"));
@@ -37,7 +37,7 @@ false
 ```
 
 
-## False
+## <a name="false">False
 Return boolean value 'false'
 ```java
 System.out.println(engine.calc("false"));
