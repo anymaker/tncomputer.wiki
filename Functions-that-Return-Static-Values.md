@@ -2,7 +2,7 @@
 
 <table>
 <tr><td>[[Null|Functions-that-Return-Static-Values#vnull]]</td><td>Return null value</td></tr>
-<tr><td>Nil</td><td>Return null value such as Null. Use it when you can't save "null" in interface</td></tr>
+<tr><td>[[Nil|#Nil]]</td><td>Return null value such as Null. Use it when you can't save "null" in interface</td></tr>
 <tr><td>True </td><td>Return boolean value 'true'</td></tr>
 <tr><td>False</td><td>Return boolean value 'false'</td></tr>
 </table>
