@@ -3,7 +3,7 @@
 These functions take a collection as a parameter and perform some calculations by it.
 
 <table>
-<tr><td>[[Count|Functions-that-Return-Static-Values#count]]Count</td><td>Calc count not null values in path</td></tr>
+<tr><td>[[Count | Functions-for-Collections#count]]</td><td>Calc count not null values in path</td></tr>
 <tr><td>Max</td><td>Detect max value</td></tr>
 <tr><td>Min</td><td>Detect minimal value</td></tr>
 </table>
