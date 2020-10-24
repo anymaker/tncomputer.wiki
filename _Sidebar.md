@@ -1,7 +1,7 @@
 <ul>
   <li>[[Home|https://github.com/anymaker/tncomputer/wiki]]</li>
   <li>[[Extendable Query Language|https://github.com/anymaker/tncomputer/wiki]]</li>
-  <li>CalcObj, Simple Сalculations
+  <li>Сalculations
     <ul>
       <li>Usage</li>
       <li>[[Functions | Functions]]
@@ -19,7 +19,7 @@
       <li>Add Own Type</li>
     </ul>
   </li>
-<li>Generate SQL Query by Formula</li>
+<li>Generate SQL Query</li>
   <li>Top level page
     <ul>
       <li>Sub-page</li>
