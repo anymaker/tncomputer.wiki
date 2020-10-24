@@ -3,7 +3,7 @@
   <li>[[Extendable Query Language | Extendable-Query-Language]]</li>
   <li>Computing
     <ul>
-      <li>Usage</li>
+      <li>[[Simple Usage | Simple-usage]]</li>
       <li>[[Functions | Functions]]
         <ul>
           <li>[[Static Values | Functions-that-Return-Static-Values]]</li>
