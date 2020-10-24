@@ -1,6 +1,6 @@
 # Computing
 
-## Specification of the formula
+## Formula specification
 
   See test [Demo.java](https://github.com/anymaker/tncomputer/blob/master/test/a2u/tn/utils/computer/Demo.java), where demonstrated possibilities.
 
