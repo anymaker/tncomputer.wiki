@@ -19,6 +19,6 @@
       <li>Add Own Type</li>
     </ul>
   </li>
-<li>Generate SQL Query</li>
+<li>[[Generate SQL Query | Generate-SQL-Query]]</li>
 <li>Find files</li>
 </ul>
