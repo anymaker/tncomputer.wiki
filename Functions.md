@@ -31,7 +31,7 @@
 <tr><td>Decode</td><td>Provide switch-case-default functionality</td></tr>
 <tr><td>IfNotNull</td><td>Return value, if checked value is not null</td></tr>
 <tr><td>Ifnn</td><td>Return value, if checked value is not null. Short synonym for function IfNotNull</td></tr>
-<tr><td>Like</td><td>Return true if the condition specified by the regular expression is true</td></tr>
+<tr><td>Length</td><td>Returns the length of the object, or -1 if not applicable</td></tr>
 </table>
 
 ## Datetime Functions
@@ -72,6 +72,7 @@
 <tr><td>Substring</td><td>Returns a string that is a substring of this string.</td></tr>
 <tr><td>Trim</td><td>Returns a string whose value is this string, with any leading and trailing</td></tr>
 <tr><td>TrimToNull</td><td>Returns a string without leading and trailing space or null if string is empty</td></tr>
+<tr><td>Like</td><td>Return true if the condition specified by the regular expression is true</td></tr>
 </table>
 
 
