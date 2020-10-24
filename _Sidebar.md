@@ -1,4 +1,5 @@
 <ul>
+  <li>/</li>
   <li>Top level page
     <ul>
       <li>Sub-page</li>
