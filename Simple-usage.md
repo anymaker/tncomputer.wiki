@@ -1,5 +1,3 @@
-# Simple usage
-
 First you need to create an instance of `a2u.tn.utils.computer.calcobj.ObjCalcEngine`.
 ObjCalcEngine is a very configurable class. 
 Therefore, creating an instance of it is hard work and requires a lot of memory and processor.
