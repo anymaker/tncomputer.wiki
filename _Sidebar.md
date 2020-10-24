@@ -14,8 +14,8 @@
           <li>[[String Functions | Functions]]</li>
         </ul>
       </li>
-      <li>Known Types</li>
       <li>Add Own Function</li>
+      <li>Known Types</li>
       <li>Add Own Type</li>
     </ul>
   </li>
