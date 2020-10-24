@@ -4,7 +4,12 @@
   <li>CalcObj, Simple Сalculations
     <ul>
       <li>Usage</li>
-      <li>Functions</li>
+      <li>[[Functions|Functions]]
+        <ul>
+          <li>[[Functions that Return Static Values|Functions-that-Return-Static-Values]]</li>
+          <li>Sub-page two</li>
+        </ul>
+      </li>
       <li>Known Types</li>
       <li>Add Own Function</li>
       <li>Add Own Type</li>
