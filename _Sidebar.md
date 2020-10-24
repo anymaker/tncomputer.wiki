@@ -1,6 +1,6 @@
 <ul>
   <li>[[Home|https://github.com/anymaker/tncomputer/wiki]]</li>
-  <li>[[Extendable Query Language|https://github.com/anymaker/tncomputer/wiki]]</li>
+  <li>[[Extendable Query Language | Extendable-Query-Language]]</li>
   <li>Computing
     <ul>
       <li>Usage</li>
