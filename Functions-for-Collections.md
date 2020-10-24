@@ -4,7 +4,7 @@ These functions take a collection as a parameter and perform some calculations b
 
 <table>
 <tr><td>[[Count | Functions-for-Collections#count]]</td><td>Calc count not null values in path</td></tr>
-<tr><td>Max</td><td>Detect max value</td></tr>
+<tr><td>[[Max   | Functions-for-Collections#max]]</td><td>Detect max value</td></tr>
 <tr><td>Min</td><td>Detect minimal value</td></tr>
 </table>
 
@@ -34,4 +34,25 @@ assertEquals(3, cnt);
 ```
 
 
+## <a name="max"></a>Max
+Detect max value.
 
+#### Incoming parameters
+ `collection` path or collection where required to find the max value or several values, among which you need to find the max value.
+#### Output
+ max value
+#### Examples
+```
+max(null)    ->  null       
+max(1)       ->  1
+max(1,2)     ->  2
+max((1,2))   ->  2
+```
+
+```java
+LList<Integer> list = new ArrayList<>();
+list.add(1);
+list.add(2);
+Object max = engine.calc("max(.)", list);
+assertEquals(2, max);
+```
