@@ -1,4 +1,3 @@
-# Extendable Query Language
 
 ## Formula specification
 
