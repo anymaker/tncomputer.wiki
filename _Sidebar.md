@@ -17,6 +17,7 @@
       <li>Add Own Function</li>
       <li>Known Types</li>
       <li>Add Own Type</li>
+      <li>Data conversion</li>
     </ul>
   </li>
 <li>[[Generate SQL Query | Generate-SQL-Query]]</li>
