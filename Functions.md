@@ -8,19 +8,19 @@
 <tr><td>False</td><td>Return boolean value 'false'</td></tr>
 </table>
 
-## Collection Functions
+## Functions for Collections
+<table>
+<tr><td>Count</td><td>Calc count not null values in path</td></tr>
+<tr><td>Max</td><td>Detect max value</td></tr>
+<tr><td>Min</td><td>Detect minimal value</td></tr>
+</table>
+
+## Functions Working Into Collection For Each Row
 <table>
 <tr><td>Distinct</td><td>Return true if this row is encountered for the first time</td></tr>
 <tr><td>First</td><td>Return true is current row is first</td></tr>
 <tr><td>Last</td><td>Return true is current row is last</td></tr>
 <tr><td>MaxInRows</td><td>Detect max value in path by all rows</td></tr>
-<tr><td>Max</td><td>Detect max value</td></tr>
-<tr><td>Min</td><td>Detect minimal value</td></tr>
-<tr><td>Count</td><td>Calc count not null values in path</td></tr>
-</table>
-
-## Functions Working Into Collection For Each Row
-<table>
 <tr><td>RowNum</td><td>Return number of current row in collection. Starting from 0.</td></tr>
 <tr><td>RowsCount</td><td>Return the number of rows in this collection</td></tr>
 </table>
