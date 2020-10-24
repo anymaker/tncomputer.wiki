@@ -4,6 +4,7 @@
   <li>Computing
     <ul>
       <li>[[Simple Usage | Simple-usage]]</li>
+      <li>[[Own Value Extraction | With-own-value-extraction-method]]</li>
       <li>[[Functions | Functions]]
         <ul>
           <li>[[Static Values | Functions-that-Return-Static-Values]]</li>
