@@ -4,10 +4,14 @@
   <li>CalcObj, Simple Сalculations
     <ul>
       <li>Usage</li>
-      <li>[[Functions|Functions]]
+      <li>[[Functions | Functions]]
         <ul>
           <li>[[Functions that Return Static Values|Functions-that-Return-Static-Values]]</li>
-          <li>Sub-page two</li>
+          <li>[[For Collections | Functions]]</li>
+          <li>[[Into Collection for Each Row | Functions]]</li>
+          <li>[[Auxiliary Functions | Functions]]</li>
+          <li>[[Datetime Functions | Functions]]</li>
+          <li>[[String Functions | Functions]]</li>
         </ul>
       </li>
       <li>Known Types</li>
