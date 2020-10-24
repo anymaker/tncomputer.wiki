@@ -6,9 +6,9 @@
       <li>Usage</li>
       <li>[[Functions | Functions]]
         <ul>
-          <li>[[Functions that Return Static Values|Functions-that-Return-Static-Values]]</li>
+          <li>[[Static Values | Functions-that-Return-Static-Values]]</li>
           <li>[[For Collections | Functions]]</li>
-          <li>[[Into Collection for Each Row | Functions]]</li>
+          <li>[[Into Collection | Functions]]</li>
           <li>[[Auxiliary Functions | Functions]]</li>
           <li>[[Datetime Functions | Functions]]</li>
           <li>[[String Functions | Functions]]</li>
