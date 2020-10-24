@@ -23,7 +23,6 @@
 <table>
 <tr><td>RowNum</td><td>Return number of current row in collection. Starting from 0.</td></tr>
 <tr><td>RowsCount</td><td>Return the number of rows in this collection</td></tr>
-<tr><td>Like</td><td></td></tr>
 </table>
 
 ## Auxiliary Functions
