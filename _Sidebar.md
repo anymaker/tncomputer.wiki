@@ -1,5 +1,5 @@
 <ul>
-  <li>[[Home|/]]</li>
+  <li>[[Home|https://github.com/anymaker/tncomputer/wiki]]</li>
   <li>Top level page
     <ul>
       <li>Sub-page</li>
