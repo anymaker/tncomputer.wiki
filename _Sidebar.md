@@ -1,5 +1,5 @@
 <ul>
-  <li>/</li>
+  <li>[[Home|/]]</li>
   <li>Top level page
     <ul>
       <li>Sub-page</li>
