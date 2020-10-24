@@ -1,7 +1,7 @@
 <ul>
   <li>[[Home|https://github.com/anymaker/tncomputer/wiki]]</li>
   <li>[[Extendable Query Language|https://github.com/anymaker/tncomputer/wiki]]</li>
-  <li>Сalculations
+  <li>Computing
     <ul>
       <li>Usage</li>
       <li>[[Functions | Functions]]
