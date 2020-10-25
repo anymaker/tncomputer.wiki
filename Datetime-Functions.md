@@ -175,7 +175,7 @@ Returns the last day of the month or year, respectively.
 #### Incoming parameters
  `date` Current date to calculate last day
 #### Output
- Count of rows, type : `int`
+ Last day of the month or year, type : `java.util.Date`
 #### Examples
 ```java
 ObjCalcEngine engine = new ObjCalcEngine();
