@@ -1,12 +1,12 @@
 
 <table>
-<tr><td>AddDays</td><td>Adds or subtracts the specified number of days</td></tr>
-<tr><td>AddHours</td><td>Adds or subtracts a specified number of hours</td></tr>
-<tr><td>AddMinutes</td><td>Adds or subtracts the specified number of minutes</td></tr>
-<tr><td>AddMonths</td><td>Adds or subtracts a specified number of months</td></tr>
-<tr><td>AddSeconds</td><td>Adds or subtracts a specified number of seconds</td></tr>
-<tr><td>AddWeeks</td><td>Adds or subtracts a specified number of weeks</td></tr>
-<tr><td>AddYears</td><td>Adds or subtracts a specified number of years</td></tr>
+<tr><td>[[AddDays    | Datetime-Functions#add]]</td><td>Adds or subtracts the specified number of days</td></tr>
+<tr><td>[[AddHours   | Datetime-Functions#add]]</td><td>Adds or subtracts a specified number of hours</td></tr>
+<tr><td>[[AddMinutes | Datetime-Functions#add]]</td><td>Adds or subtracts the specified number of minutes</td></tr>
+<tr><td>[[AddMonths  | Datetime-Functions#add]]</td><td>Adds or subtracts a specified number of months</td></tr>
+<tr><td>[[AddSeconds | Datetime-Functions#add]]</td><td>Adds or subtracts a specified number of seconds</td></tr>
+<tr><td>[[AddWeeks   | Datetime-Functions#add]]</td><td>Adds or subtracts a specified number of weeks</td></tr>
+<tr><td>[[AddYears   | Datetime-Functions#add]]</td><td>Adds or subtracts a specified number of years</td></tr>
 <tr><td>DateToStr</td><td>Convert java.util.Date to string with format</td></tr>
 <tr><td>LastDayInMonth</td><td>Returns the last day of the month</td></tr>
 <tr><td>LastDayInYear</td><td>Returns the last day of the year</td></tr>
@@ -15,7 +15,7 @@
 <tr><td>ToDate</td><td>Converts a string with format to java.util.Date</td></tr>
 </table>
 
-## Add DateTime Component
+## <a name="add">Add DateTime Component
 Adds or subtracts values for date components.
 ### Syntax
 ```
