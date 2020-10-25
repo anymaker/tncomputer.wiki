@@ -46,9 +46,6 @@ assertEquals("aaa", str);
 
 ## <a name="ifnn"></a> IfNotNull
 Return value, if checked value is not null.
-
-#### Incoming parameters
- `collection` path or collection where required to count the number of rows
 ### Syntax
 ```
 ifNotNull(expressionForCheck, expressionValue)
