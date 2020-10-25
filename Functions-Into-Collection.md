@@ -1,10 +1,10 @@
 This functions working into collection for each row.
 
 <table>
-<tr><td>[[distinct | Functions-Into-Collection#distinct]]</td><td>Return true if this row is encountered for the first time</td></tr>
-<tr><td>[[first    | Functions-Into-Collection#firsr]]</td><td>Return true is current row is first</td></tr>
-<tr><td>[[last     | Functions-Into-Collection#last]]</td><td>Return true is current row is last</td></tr>
-<tr><td>[[maxInRows| Functions-Into-Collection#maxinrows]]</td><td>Detect max value in path by all rows</td></tr>
+<tr><td>[[Distinct | Functions-Into-Collection#distinct]]</td><td>Return true if this row is encountered for the first time</td></tr>
+<tr><td>[[First    | Functions-Into-Collection#firsr]]</td><td>Return true is current row is first</td></tr>
+<tr><td>[[Last     | Functions-Into-Collection#last]]</td><td>Return true is current row is last</td></tr>
+<tr><td>[[MaxInRows| Functions-Into-Collection#maxinrows]]</td><td>Detect max value in path by all rows</td></tr>
 <tr><td>RowNum</td><td>Return number of current row in collection. Starting from 0.</td></tr>
 <tr><td>RowsCount</td><td>Return the number of rows in this collection</td></tr>
 </table>
@@ -74,7 +74,7 @@ assertEquals("three", result);
 
 
 
-## <a name="maxinrows"></a>maxInRows
+## <a name="maxinrows"></a>MaxInRows
 Determine the max value in the path across all rows. \
 Unlike the similar function "max", this function looks for the largest value in all rows processed by the filter.
 
