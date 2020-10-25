@@ -1,0 +1,24 @@
+
+## String Functions
+<table>
+<tr><td>CharAt</td><td>Return one character from position. The first position has index 0</td></tr>
+<tr><td>EndWith</td><td>Tests if string ends with the specified suffix.</td></tr>
+<tr><td>ExtractDigits</td><td>Retrieves all digits from a string</td></tr>
+<tr><td>Format</td><td>Formats a number into a string by mask</td></tr>
+<tr><td>IndexOf</td><td>Returns the index within string of the first occurrence of the specified substring.</td></tr>
+<tr><td>IsBlank</td><td>Checks if string contain only whitespace characters or null</td></tr>
+<tr><td>IsEmpty</td><td>Checks if a string is empty ('') or null.</td></tr>
+<tr><td>LTrim</td><td>Remove leading whitespace</td></tr>
+<tr><td>NormalizeSpaces</td><td>Returned string with normalized spaces</td></tr>
+<tr><td>PadLeft</td><td>Adds characters to the left of the string until the string reaches the specified length.</td></tr>
+<tr><td>PadRight</td><td>Adds characters to the right of the string until the string reaches the specified length.</td></tr>
+<tr><td>RemoveSpaces</td><td>Remove all space characters</td></tr>
+<tr><td>RemoveWhitespaces</td><td>Remove all whitespaces characters</td></tr>
+<tr><td>Replace</td><td>Returns a string resulting from replacing all occurrences of oldString in this string with newString.</td></tr>
+<tr><td>RTrim</td><td>Remove trailing whitespace</td></tr>
+<tr><td>StartsWith</td><td>Tests if string starts with the specified prefix.</td></tr>
+<tr><td>Substring</td><td>Returns a string that is a substring of this string.</td></tr>
+<tr><td>Trim</td><td>Returns a string whose value is this string, with any leading and trailing</td></tr>
+<tr><td>TrimToNull</td><td>Returns a string without leading and trailing space or null if string is empty</td></tr>
+<tr><td>Like</td><td>Return true if the condition specified by the regular expression is true</td></tr>
+</table>
