@@ -1,5 +1,3 @@
-# Functions for Collections
-
 These functions take a collection as a parameter and perform some calculations by it.
 
 <table>
