@@ -6,7 +6,7 @@ This functions working into collection for each row.
 <tr><td>[[Last     | Functions-Into-Collection#last]]</td><td>Return true is current row is last</td></tr>
 <tr><td>[[MaxInRows| Functions-Into-Collection#maxinrows]]</td><td>Detect max value in path by all rows</td></tr>
 <tr><td>[[RowNum   | Functions-Into-Collection#rownum]]</td><td>Return number of current row in collection. Starting from 0.</td></tr>
-<tr><td>RowsCount</td><td>Return the number of rows in this collection</td></tr>
+<tr><td>[[RowsCount| Functions-Into-Collection#rowscount]]</td><td>Return the number of rows in this collection</td></tr>
 </table>
 
 ## <a name="distinct"></a>Distinct
@@ -130,4 +130,25 @@ list.add("three");
 
 String result = engine.calc("   .(rownum = 3)   ", list, String.class);
 assertEquals("three", result);
+```
+
+
+
+## <a name="rowscount"></a>RowsCount
+Return the number of rows in this collection
+
+#### Incoming parameters
+ no parameters
+#### Output
+ rows count, type : `int`
+#### Examples
+```java
+List<String> list = new ArrayList<>();
+list.add("one");
+list.add(null);
+list.add("two");
+list.add("three");
+
+String result = engine.calc("   .(rownum = rowscount-2)   ", list, String.class);
+assertEquals("two", result);
 ```
