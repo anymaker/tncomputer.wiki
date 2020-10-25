@@ -10,8 +10,8 @@
 <tr><td>[[DateToStr  | Datetime-Functions#datetostr]]</td><td>Convert java.util.Date to string with format</td></tr>
 <tr><td>[[LastDayInMonth | Datetime-Functions#lastday]]</td><td>Returns the last day of the month</td></tr>
 <tr><td>[[LastDayInYear  | Datetime-Functions#lastday]]</td><td>Returns the last day of the year</td></tr>
-<tr><td>SysDate</td><td>Returns the current date without time, that is, the time will always be 00:00:00</td></tr>
-<tr><td>SysTime</td><td>Returns the current datetime</td></tr>
+<tr><td>[[SysDate    | Datetime-Functions#systime]]</td><td>Returns the current date without time, that is, the time will always be 00:00:00</td></tr>
+<tr><td>[[SysTime    | Datetime-Functions#systime]]</td><td>Returns the current datetime</td></tr>
 <tr><td>[[ToDate     | Datetime-Functions#datetostr]]</td><td>Converts a string with format to java.util.Date</td></tr>
 </table>
 
@@ -198,4 +198,21 @@ assertEquals("2018.12.31-10:35:17", df.format(date));
 
 
 
- 
+## <a name="systime"></a>SysDate and SysTime
+Returns the current date or the current datetime.
+
+#### Incoming parameters
+ No parameters
+#### Output
+ The current date or the current datetime, type : `java.util.Date`
+#### Examples
+```java
+ObjCalcEngine engine = new ObjCalcEngine();
+System.out.println(engine.calc("   sysDate   "));
+System.out.println(engine.calc("   sysTime   "));
+``` 
+Output
+```
+2020-10-25
+Sun Oct 25 17:23:19 MSK 2020
+```
