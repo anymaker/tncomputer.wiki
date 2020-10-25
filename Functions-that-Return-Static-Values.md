@@ -1,4 +1,3 @@
-# Functions that Return Static Values
 
 <table>
 <tr><td>[[Null|Functions-that-Return-Static-Values#null]]</td><td>Return null value</td></tr>
