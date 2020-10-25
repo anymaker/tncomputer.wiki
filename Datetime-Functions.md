@@ -15,7 +15,7 @@
 <tr><td>ToDate</td><td>Converts a string with format to java.util.Date</td></tr>
 </table>
 
-## Add date component
+## Add DateTime Component
 Adds or subtracts values for date components.
 ### Syntax
 ```
