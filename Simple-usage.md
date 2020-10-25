@@ -26,7 +26,7 @@ Object calc(Formula formula)
 ```
 The `query` parameter is a string formula of type `java.util.String`. \
 The `formula` parameter is a pre-parsed formula string. Use this method if the formula never changes. \
-The `cls` parameter indicates the type to which you want to cast the total value. Conversion takes place in accordance with the configured converters of type. \
+The `cls` parameter indicates the type to which you want to cast the total value. Conversion takes place in accordance with the configured converters of type.
 
 Example
 ```java
