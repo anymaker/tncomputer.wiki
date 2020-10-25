@@ -4,8 +4,8 @@
 <tr><td>[[Decode    | Auxiliary-Functions#decode]]</td><td>Provide switch-case-default functionality</td></tr>
 <tr><td>[[Ifnn      | Auxiliary-Functions#ifnn]]</td><td>Return value, if checked value is not null. Short synonym for function IfNotNull</td></tr>
 <tr><td>[[IfNotNull | Auxiliary-Functions#ifnn]]</td><td>Return value, if checked value is not null</td></tr>
-<tr><td>[[Length | Auxiliary-Functions#length]]</td><td>Returns the length of the object, or -1 if not applicable</td></tr>
-<tr><td>Nvl</td><td>Return substitute if value is null</td></tr>
+<tr><td>[[Length    | Auxiliary-Functions#length]]</td><td>Returns the length of the object, or -1 if not applicable</td></tr>
+<tr><td>[[Nvl       | Auxiliary-Functions#nvl]]</td><td>Return substitute if value is null</td></tr>
 </table>
 
 
@@ -100,4 +100,23 @@ Map<String, Object> data = new HashMap<>();
 data.put("map", map);
 len = engine.calc("   length(.map)   ", data, Integer.class);
 assertEquals(2, len);
+```
+
+
+
+## <a name="nvl"></a>Nvl
+Return substitute if value is null.
+
+#### Incoming parameters
+`value` The value to test to null. \
+`substitute` The value to be used if `value` is null.
+#### Output
+ Result value with type as `value` or `substitute` 
+#### Examples
+```java
+String str = engine.calc("   'aaa' + nvl(null, ' ' + 'bbb')   ", String.class);
+assertEquals("aaa bbb", str);
+
+str = engine.calc("   'aaa ' + nvl('no null', ' ' + 'bbb')   ", String.class);
+assertEquals("aaa no null", str);
 ```
