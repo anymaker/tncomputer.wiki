@@ -5,7 +5,7 @@ This functions working into collection for each row.
 <tr><td>[[First    | Functions-Into-Collection#firsr]]</td><td>Return true is current row is first</td></tr>
 <tr><td>[[Last     | Functions-Into-Collection#last]]</td><td>Return true is current row is last</td></tr>
 <tr><td>[[MaxInRows| Functions-Into-Collection#maxinrows]]</td><td>Detect max value in path by all rows</td></tr>
-<tr><td>RowNum</td><td>Return number of current row in collection. Starting from 0.</td></tr>
+<tr><td>[[RowNum   | Functions-Into-Collection#rownum]]</td><td>Return number of current row in collection. Starting from 0.</td></tr>
 <tr><td>RowsCount</td><td>Return the number of rows in this collection</td></tr>
 </table>
 
@@ -110,3 +110,24 @@ String result = engine.calc("   .(.value = maxInRows(.value)).name   ", list, St
 assertEquals("CCC", result);
 ```
 
+
+
+
+## <a name="rownum"></a>RowNum
+Return number of current row in collection. Starting from 0.
+
+#### Incoming parameters
+ no parameters
+#### Output
+ row number, type : `int`
+#### Examples
+```java
+List<String> list = new ArrayList<>();
+list.add("one");
+list.add(null);
+list.add("two");
+list.add("three");
+
+String result = engine.calc("   .(rownum = 3)   ", list, String.class);
+assertEquals("three", result);
+```
