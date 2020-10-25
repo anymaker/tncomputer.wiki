@@ -12,7 +12,7 @@
 <tr><td>LastDayInYear</td><td>Returns the last day of the year</td></tr>
 <tr><td>SysDate</td><td>Returns the current date without time, that is, the time will always be 00:00:00</td></tr>
 <tr><td>SysTime</td><td>Returns the current datetime</td></tr>
-<tr><td>ToDate</td><td>Converts a string with format to java.util.Date</td></tr>
+<tr><td>[[ToDate     | Datetime-Functions#datetostr]]</td><td>Converts a string with format to java.util.Date</td></tr>
 </table>
 
 ## <a name="add">Add DateTime Component
@@ -92,14 +92,16 @@ public class Test {
 }
 ```
 
-## <a name="datetostr"></a>DateToStr
+## <a name="datetostr"></a>DateToStr and ToDate
 Convert date to string with format
 ### Syntax
 ```
-dateToStr(input, format)
+dateToStr(date, format)
+todate(string, format)
 ```
 #### Incoming parameters
-`input` Date value. By default, the value can be of the type `java.util.Date`, `java.time.LocalDateTime` or `java.time.LocalDate`. \
+`date` Date value. By default, the value can be of the type `java.util.Date`, `java.time.LocalDateTime` or `java.time.LocalDate`. \
+`string` String with date. \
 `format` The Output format string with date.
 ##### Supported Format Patterns
 Here is the full list of supported date and time format characters from the [Javadocs](https://docs.oracle.com/javase/8/docs/api/java/text/SimpleDateFormat.html).
@@ -144,16 +146,24 @@ String etalon = "2018.11.23-15:43:38";
 DateFormat df  = new SimpleDateFormat("yyyy.MM.dd-HH:mm:ss");
 Date date = df.parse(etalon);
 
-String result = engine.calc("dateToStr(., 'yyyy.MM.dd-HH:mm:ss')", date, String.class);
-assertEquals(etalon, result);
+//toString Date
+String result1 = engine.calc("dateToStr(., 'yyyy.MM.dd-HH:mm:ss')", date, String.class);
+assertEquals(etalon, result1);
 
+//toString LocalDateTime
 LocalDateTime ldt = LocalDateTime.parse(etalon, DateTimeFormatter.ofPattern("yyyy.MM.dd-HH:mm:ss"));
 String result2 = engine.calc("dateToStr(., 'yyyy.MM.dd-HH:mm:ss')", ldt, String.class);
 assertEquals(etalon, result2);
 
+//toString LocalDate
 LocalDate ldate = LocalDate.parse(etalon, DateTimeFormatter.ofPattern("yyyy.MM.dd-HH:mm:ss"));
 String result3 = engine.calc("dateToStr(., 'yyyy.MM.dd-HH:mm:ss')", ldate, String.class);
 assertEquals("2018.11.23-00:00:00", result3);
+
+//toDate
+Date result = engine.calc("todate('2018.11.23-15:43:38', 'yyyy.MM.dd-HH:mm:ss')", Date.class);
+Date sample = df.parse("2018.11.23-15:43:38");
+assertEquals(sample, result);
 ```
 
 
