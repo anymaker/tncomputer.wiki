@@ -4,7 +4,7 @@
 <tr><td>[[Decode    | Auxiliary-Functions#decode]]</td><td>Provide switch-case-default functionality</td></tr>
 <tr><td>[[Ifnn      | Auxiliary-Functions#ifnn]]</td><td>Return value, if checked value is not null. Short synonym for function IfNotNull</td></tr>
 <tr><td>[[IfNotNull | Auxiliary-Functions#ifnn]]</td><td>Return value, if checked value is not null</td></tr>
-<tr><td>Length</td><td>Returns the length of the object, or -1 if not applicable</td></tr>
+<tr><td>[[Length | Auxiliary-Functions#length]]</td><td>Returns the length of the object, or -1 if not applicable</td></tr>
 <tr><td>Nvl</td><td>Return substitute if value is null</td></tr>
 </table>
 
@@ -52,8 +52,8 @@ ifNotNull(expressionForCheck, expressionValue)
 ifnn(expressionForCheck, expressionValue)
 ```
 #### Incoming parameters
-`expressionForCheck` - The expression whose result is checked for null  \
-`expressionValue` - The expression that will be the result if the `expressionForCheck` is not null \
+`expressionForCheck` - The expression whose result is checked for null.  \
+`expressionValue` - The expression that will be the result if the `expressionForCheck` is not null.
 #### Output
  Result value with type as `expressionValue`
 #### Examples
@@ -64,4 +64,40 @@ assertEquals("aaa", str);
 
 String str = engine.calc("   'aaa' + ifnn('not null', ' ' + 'bbb'   ", String.class);
 assertEquals("aaa bbb", str);
+```
+
+
+
+
+## <a name="length"></a>Length
+Returns the length of the object, or -1 if not applicable.
+
+#### Incoming parameters
+ `value` path or collection where required to count the number of rows
+#### Output
+ Length of the object, type : `long`
+#### Examples
+```java
+int len = engine.calc("   length(null)   ", Integer.class);
+assertEquals(0, len);
+
+len = engine.calc("   length('abcdf')   ", Integer.class);
+assertEquals(5, len);
+
+len = engine.calc("   length(1)   ", Integer.class);
+assertEquals(1, len);
+
+len = engine.calc("   length(123)   ", Integer.class);
+assertEquals(3, len);
+
+len = engine.calc("   length((1,2,3,4,5))   ", Integer.class);
+assertEquals(5, len);
+
+Map<String, Integer> map = new HashMap<>();
+map.put("1", 1);
+map.put("2", 2);
+Map<String, Object> data = new HashMap<>();
+data.put("map", map);
+len = engine.calc("   length(.map)   ", data, Integer.class);
+assertEquals(2, len);
 ```
