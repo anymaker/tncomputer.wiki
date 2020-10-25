@@ -137,7 +137,8 @@ Here is the full list of supported date and time format characters from the [Jav
 </table>
 
 #### Output
- Date string representation, type : `String`
+ Value with type `String` for `dateToStr` \
+ Value with type `java.util.Date` for `toDate`
 #### Examples
 ```java
 ObjCalcEngine engine = new ObjCalcEngine();
