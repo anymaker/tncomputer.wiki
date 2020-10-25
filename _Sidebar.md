@@ -11,7 +11,7 @@
           <li>[[For Collections | Functions-for-Collections]]</li>
           <li>[[Into Collection | Functions-Into-Collection]]</li>
           <li>[[Auxiliary Functions | Functions]]</li>
-          <li>[[Datetime Functions | Functions]]</li>
+          <li>[[Datetime Functions | Datetime-Functions]]</li>
           <li>[[String Functions | Functions]]</li>
         </ul>
       </li>
