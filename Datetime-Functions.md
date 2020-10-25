@@ -7,7 +7,7 @@
 <tr><td>[[AddSeconds | Datetime-Functions#add]]</td><td>Adds or subtracts a specified number of seconds</td></tr>
 <tr><td>[[AddWeeks   | Datetime-Functions#add]]</td><td>Adds or subtracts a specified number of weeks</td></tr>
 <tr><td>[[AddYears   | Datetime-Functions#add]]</td><td>Adds or subtracts a specified number of years</td></tr>
-<tr><td>DateToStr</td><td>Convert java.util.Date to string with format</td></tr>
+<tr><td>[[DateToStr  | Datetime-Functions#datetostr]]</td><td>Convert java.util.Date to string with format</td></tr>
 <tr><td>LastDayInMonth</td><td>Returns the last day of the month</td></tr>
 <tr><td>LastDayInYear</td><td>Returns the last day of the year</td></tr>
 <tr><td>SysDate</td><td>Returns the current date without time, that is, the time will always be 00:00:00</td></tr>
@@ -91,6 +91,72 @@ public class Test {
   }
 }
 ```
+
+## <a name="datetostr"></a>DateToStr
+Convert date to string with format
+### Syntax
+```
+dateToStr(input, format)
+```
+#### Incoming parameters
+`input` Date value. By default, the value can be of the type `java.util.Date`, `java.time.LocalDateTime` or `java.time.LocalDate`. \
+`format` The Output format string with date.
+##### Supported Format Patterns
+Here is the full list of supported date and time format characters from the [Javadocs](https://docs.oracle.com/javase/8/docs/api/java/text/SimpleDateFormat.html).
+<table>
+ <thead>
+  <tr> <th>Letter</th> <th>Date or Time Component</th> <th>Presentation</th> <th>Examples</th> </tr>
+ </thead>
+ <tbody>
+  <tr> <td><code>G</code></td> <td>Era designator</td> <td>Text</td> <td><code>AD</code></td> </tr>
+  <tr> <td><code>y</code></td> <td>Year</td> <td>Year</td> <td><code>1996</code>;&nbsp;<code>96</code></td> </tr>
+  <tr> <td><code>Y</code></td> <td>Week year</td> <td>Year</td> <td><code>2009</code>;&nbsp;<code>09</code></td> </tr>
+  <tr> <td><code>M</code></td> <td>Month in year (context sensitive)</td> <td>Month</td> <td><code>July</code>;&nbsp;<code>Jul</code>;&nbsp;<code>07</code></td> </tr>
+  <tr> <td><code>L</code></td> <td>Month in year (standalone form)</td> <td>Month</td> <td><code>July</code>;&nbsp;<code>Jul</code>;&nbsp;<code>07</code></td> </tr>
+  <tr> <td><code>w</code></td> <td>Week in year</td> <td>Number</td> <td><code>27</code></td> </tr>
+  <tr> <td><code>W</code></td> <td>Week in month</td> <td>Number</td> <td><code>2</code></td> </tr>
+  <tr> <td><code>D</code></td> <td>Day in year</td> <td>Number</td> <td><code>189</code></td> </tr>
+  <tr> <td><code>d</code></td> <td>Day in month</td> <td>Number</td> <td><code>10</code></td> </tr>
+  <tr> <td><code>F</code></td> <td>Day of week in month</td> <td>Number</td> <td><code>2</code></td> </tr>
+  <tr> <td><code>E</code></td> <td>Day name in week</td> <td>Text</td> <td><code>Tuesday</code>;&nbsp;<code>Tue</code></td> </tr>
+  <tr> <td><code>u</code></td> <td>Day number of week (1 = Monday, …, 7 = Sunday)</td> <td>Number</td> <td><code>1</code></td> </tr>
+  <tr> <td><code>a</code></td> <td>Am/pm marker</td> <td>Text</td> <td><code>PM</code></td> </tr>
+  <tr> <td><code>H</code></td> <td>Hour in day (0-23)</td> <td>Number</td> <td><code>0</code></td> </tr>
+  <tr> <td><code>k</code></td> <td>Hour in day (1-24)</td> <td>Number</td> <td><code>24</code></td> </tr>
+  <tr> <td><code>K</code></td> <td>Hour in am/pm (0-11)</td> <td>Number</td> <td><code>0</code></td> </tr>
+  <tr> <td><code>h</code></td> <td>Hour in am/pm (1-12)</td> <td>Number</td> <td><code>12</code></td> </tr>
+  <tr> <td><code>m</code></td> <td>Minute in hour</td> <td>Number</td> <td><code>30</code></td> </tr>
+  <tr> <td><code>s</code></td> <td>Second in minute</td> <td>Number</td> <td><code>55</code></td> </tr>
+  <tr> <td><code>S</code></td> <td>Millisecond</td> <td>Number</td> <td><code>978</code></td> </tr>
+  <tr> <td><code>z</code></td> <td>Time zone</td> <td>General time zone</td> <td><code>Pacific Standard time</code>;&nbsp;<code>PST</code>;&nbsp;<code>GMT-08:00</code> </td> </tr>
+  <tr> <td><code>Z</code></td> <td>Time zone</td> <td>RFC 822 time zone</td>  <td><code>-0800</code></td>
+  <tr> <td><code>X</code></td> <td>Time zone</td> <td>ISO 8601 time zone</td>  <td><code>-08</code>;&nbsp;<code>-0800</code>;&nbsp;<code>-08:00</code></td> </tr>
+ </tbody>
+</table>
+
+#### Output
+ Date string representation, type : `String`
+#### Examples
+```java
+ObjCalcEngine engine = new ObjCalcEngine();
+String etalon = "2018.11.23-15:43:38";
+
+DateFormat df  = new SimpleDateFormat("yyyy.MM.dd-HH:mm:ss");
+Date date = df.parse(etalon);
+
+String result = engine.calc("dateToStr(., 'yyyy.MM.dd-HH:mm:ss')", date, String.class);
+assertEquals(etalon, result);
+
+LocalDateTime ldt = LocalDateTime.parse(etalon, DateTimeFormatter.ofPattern("yyyy.MM.dd-HH:mm:ss"));
+String result2 = engine.calc("dateToStr(., 'yyyy.MM.dd-HH:mm:ss')", ldt, String.class);
+assertEquals(etalon, result2);
+
+LocalDate ldate = LocalDate.parse(etalon, DateTimeFormatter.ofPattern("yyyy.MM.dd-HH:mm:ss"));
+String result3 = engine.calc("dateToStr(., 'yyyy.MM.dd-HH:mm:ss')", ldate, String.class);
+assertEquals("2018.11.23-00:00:00", result3);
+```
+
+
 
 
 
