@@ -8,8 +8,8 @@
 <tr><td>[[AddWeeks   | Datetime-Functions#add]]</td><td>Adds or subtracts a specified number of weeks</td></tr>
 <tr><td>[[AddYears   | Datetime-Functions#add]]</td><td>Adds or subtracts a specified number of years</td></tr>
 <tr><td>[[DateToStr  | Datetime-Functions#datetostr]]</td><td>Convert java.util.Date to string with format</td></tr>
-<tr><td>LastDayInMonth</td><td>Returns the last day of the month</td></tr>
-<tr><td>LastDayInYear</td><td>Returns the last day of the year</td></tr>
+<tr><td>[[LastDayInMonth | Datetime-Functions#lastday]]</td><td>Returns the last day of the month</td></tr>
+<tr><td>[[LastDayInYear  | Datetime-Functions#lastday]]</td><td>Returns the last day of the year</td></tr>
 <tr><td>SysDate</td><td>Returns the current date without time, that is, the time will always be 00:00:00</td></tr>
 <tr><td>SysTime</td><td>Returns the current datetime</td></tr>
 <tr><td>[[ToDate     | Datetime-Functions#datetostr]]</td><td>Converts a string with format to java.util.Date</td></tr>
@@ -93,7 +93,7 @@ public class Test {
 ```
 
 ## <a name="datetostr"></a>DateToStr and ToDate
-Convert date to string with format
+Convert date to string with format and back
 ### Syntax
 ```
 dateToStr(date, format)
@@ -168,6 +168,33 @@ assertEquals(sample, result);
 ```
 
 
+
+## <a name="lastday"></a>LastDayInMonth and LastDayInYear 
+Returns the last day of the month or year, respectively.
+
+#### Incoming parameters
+ `date` Current date to calculate last day
+#### Output
+ Count of rows, type : `int`
+#### Examples
+```java
+ObjCalcEngine engine = new ObjCalcEngine();
+DateFormat df = new SimpleDateFormat("yyyy.MM.dd-HH:mm:ss");
+
+//lastDayInMonth
+ Date date = engine.calc("   lastDayInMonth(todate('2018.02.01', 'yyyy.MM.dd'))   ", Date.class);
+assertEquals("2018.02.28-00:00:00", df.format(date));
+
+date = engine.calc("   lastDayInMonth(todate('2018.02.01-10:35:17', 'yyyy.MM.dd-HH:mm:ss'))   ", Date.class);
+assertEquals("2018.02.28-10:35:17", df.format(date));
+
+//lastDayInYear
+date = engine.calc("   lastDayInYear(todate('2018.02.01', 'yyyy.MM.dd'))   ", Date.class);
+assertEquals("2018.12.31-00:00:00", df.format(date));
+
+date = engine.calc("   lastDayInYear(todate('2018.02.01-10:35:17', 'yyyy.MM.dd-HH:mm:ss'))   ", Date.class);
+assertEquals("2018.12.31-10:35:17", df.format(date));
+```
 
 
 
