@@ -7,12 +7,12 @@
       <li>[[Own Value Extraction | With-own-value-extraction-method]]</li>
       <li>[[Functions | Functions]]
         <ul>
-          <li>[[Static Values | Functions-that-Return-Static-Values]]</li>
-          <li>[[For Collections | Functions-for-Collections]]</li>
-          <li>[[Into Collection | Functions-Into-Collection]]</li>
+          <li>[[Static Values       | Functions-that-Return-Static-Values]]</li>
+          <li>[[For Collections     | Functions-for-Collections]]</li>
+          <li>[[Into Collection     | Functions-Into-Collection]]</li>
           <li>[[Auxiliary Functions | Auxiliary-Functions]]</li>
-          <li>[[Datetime Functions | Datetime-Functions]]</li>
-          <li>[[String Functions | Functions]]</li>
+          <li>[[Datetime Functions  | Datetime-Functions]]</li>
+          <li>[[String Functions    | String-Functions]]</li>
         </ul>
       </li>
       <li>Add Own Function</li>
