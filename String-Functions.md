@@ -8,7 +8,8 @@
 <tr><td>IndexOf</td><td>Returns the index within string of the first occurrence of the specified substring.</td></tr>
 <tr><td>IsBlank</td><td>Checks if string contain only whitespace characters or null</td></tr>
 <tr><td>IsEmpty</td><td>Checks if a string is empty ('') or null.</td></tr>
-<tr><td>Like</td><td>Return true if the condition specified by the regular expression is true</td></tr>
+<tr><td>Like</td><td>Returns true if the condition specified in the template is met, similar to the 'like' operation as in databases</td></tr>
+<tr><td>LikeRegexp</td><td>Return true if the condition specified by the regular expression is true</td></tr>
 <tr><td>LTrim</td><td>Remove leading whitespace</td></tr>
 <tr><td>NormalizeSpaces</td><td>Returned string with normalized spaces</td></tr>
 <tr><td>PadLeft</td><td>Adds characters to the left of the string until the string reaches the specified length.</td></tr>
