@@ -13,6 +13,7 @@
 <tr><td>[[SysDate    | Datetime-Functions#systime]]</td><td>Returns the current date without time, that is, the time will always be 00:00:00</td></tr>
 <tr><td>[[SysTime    | Datetime-Functions#systime]]</td><td>Returns the current datetime</td></tr>
 <tr><td>[[ToDate     | Datetime-Functions#datetostr]]</td><td>Converts a string with format to java.util.Date</td></tr>
+<tr><td>[[ToTimeZone | Datetime-Functions#totimezone]]</td><td>Converts a date to a different time zone</td></tr>
 </table>
 
 ## <a name="add">Add DateTime Component
@@ -215,4 +216,25 @@ Output
 ```
 2020-10-25
 Sun Oct 25 17:23:19 MSK 2020
+```
+
+
+
+
+## <a name="totimezone"></a>ToTimeZone
+Converts a date to a different time zone
+#### Incoming parameters
+`time` DateTime in any type java.util.Date or java.time.*
+`zone` Offset to the time zone in any format recognized by java.time.ZoneOffset
+#### Output
+DateTime converted to new timezone. As default in java.time.OffsetDateTime
+#### Examples
+```java
+    String result = engine.calc(
+      "dateToStr(toTimeZone(toDate('2020.03.23 12:54:16+03:00', 'yyyy.MM.dd HH:mm:ssXXX'), " +
+        "                          '+05'" +
+        "                         ), " +
+        "               'yyyy.MM.dd HH:mm:ssXXX'" +
+        "              )", String.class);
+    assertEquals("2020.03.23 14:54:16+05:00", result);
 ```
