@@ -43,6 +43,26 @@ String str = engine.calc("   'aaa' + decode(null, '', ' ' + 'bbb')   ", testValu
 assertEquals("aaa", str);
 ```
 
+#### Using as case-when-default
+```
+@Test
+  public void run08() {
+    Map<String, Object> map = new LinkedHashMap<String, Object>(){{
+      put("fieldA", 10);
+      put("fieldB", 20);
+      put("fieldC", 30);
+    }};
+
+    Formula formula = new Formula("decode(true, .fieldA=10, 'resultA', .fieldB=20, 'resultB')");
+    String str = engine.calc(formula, map, String.class);
+    assertEquals("resultA", str);
+
+    formula = new Formula("decode(true, .fieldA=11, 'resultA', .fieldB=20, 'resultB')");
+    str = engine.calc(formula, map, String.class);
+    assertEquals("resultB", str);
+  }
+```
+
 
 ## <a name="ifnn"></a> IfNotNull
 Return value, if checked value is not null.
