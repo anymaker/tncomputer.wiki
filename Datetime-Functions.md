@@ -217,15 +217,15 @@ Output
 2020-10-25
 Sun Oct 25 17:23:19 MSK 2020
 ```
-
-
-
-
+ 
+ 
+ 
+ 
 ## <a name="totimezone"></a>ToTimeZone
 Converts a date to a different time zone
 #### Incoming parameters
-`time` DateTime in any type java.util.Date or java.time.*
-`zone` Offset to the time zone in any format recognized by java.time.ZoneOffset
+`time` DateTime in any type java.util.Date or java.time.* \
+`zone` Offset to the time zone in any format recognized by java.time.ZoneOffset 
 #### Output
 DateTime converted to new timezone. As default in java.time.OffsetDateTime
 #### Examples
