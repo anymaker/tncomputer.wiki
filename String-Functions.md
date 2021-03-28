@@ -210,7 +210,7 @@ assertTrue(isBlank);
 Checks that the string contains no characters or null.
 ### Syntax
 ```
-charAt(string, position)
+isEmpty(string)
 ```
 #### Incoming parameters
 <table>
