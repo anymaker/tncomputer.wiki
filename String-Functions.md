@@ -9,7 +9,7 @@
 <tr><td>[[IsBlank         | String-Functions#isblank]]</td>      <td>Checks if string contain only whitespace characters or null</td></tr>
 <tr><td>[[IsEmpty         | String-Functions#isempty]]</td>      <td>Checks that the string contains no characters or null.</td></tr>
 <tr><td>[[Like            | String-Functions#like]]</td>         <td>Returns true if the condition specified in the template is met, similar to the 'like' operation as in databases</td></tr>
-<tr><td>LikeRegexp</td><td>Return true if the condition specified by the regular expression is true</td></tr>
+<tr><td>[[LikeRegexp      | String-Functions#likeregexp]]</td><td>Return true if the condition specified by the regular expression is true</td></tr>
 <tr><td>LTrim</td><td>Remove leading whitespace</td></tr>
 <tr><td>NormalizeSpaces</td><td>Returned string with normalized spaces</td></tr>
 <tr><td>PadLeft</td><td>Adds characters to the left of the string until the string reaches the specified length.</td></tr>
@@ -248,7 +248,7 @@ assertTrue(isBlank);
 Returns true if the condition specified in the template is met, similar to the 'like' operation as in databases.
 ### Syntax
 ```
-charAt(string, position)
+like(string, template)
 ```
 #### Incoming parameters
 <table>
@@ -266,4 +266,30 @@ True if the tested string matches the search expression.
 ```java
 assertTrue(engine.calc(new Formula("like('abcdfab', 'a%b')"), Boolean.class));
 assertTrue(engine.calc(new Formula("like('abcdfabghc', 'a%b%c')"), Boolean.class));
+```
+
+
+
+
+
+## <a name="likeregexp"></a> LikeRegexp
+Return true if the condition specified by the regular expression is true
+### Syntax
+```
+likeRegexp(string, template)
+```
+#### Incoming parameters
+<table>
+<tr><th>Parameter Name</th><th>Type</th>  <th>require</th><th>Description</th>                                              <th>Default Value</th></tr>
+<tr><td>string</td>        <td>String</td><td>Yes</td>    <td>The incoming string to test</td>                             <td></td>             </tr>
+<tr><td>template</td>      <td>String</td><td>Yes</td>    <td>regexp expression</td><td></td>             </tr>
+</table>
+
+#### Output
+Type: boolean \
+True if the tested string matches the search expression.
+### Examples
+```java
+assertTrue(engine.calc(new Formula("likeRegexp('abcdfab', '^a.*b$')"), Boolean.class));
+assertTrue(engine.calc(new Formula("likeRegexp('abcdfabghc', '^a.*b.*c$')"), Boolean.class));
 ```
