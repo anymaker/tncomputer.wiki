@@ -6,7 +6,7 @@
 <tr><td>[[ExtractDigits   | String-Functions#extractdigits]]</td><td>Retrieves all digits from a string</td></tr>
 <tr><td>[[Format          | String-Functions#format]]</td>       <td>Formats a number into a string by mask</td></tr>
 <tr><td>[[IndexOf         | String-Functions#indexof]]</td>      <td>Returns the index within string of the first occurrence of the specified substring.</td></tr>
-<tr><td>IsBlank</td><td>Checks if string contain only whitespace characters or null</td></tr>
+<tr><td>[[IsBlank         | String-Functions#isblank]]</td><td>Checks if string contain only whitespace characters or null</td></tr>
 <tr><td>IsEmpty</td><td>Checks if a string is empty ('') or null.</td></tr>
 <tr><td>Like</td><td>Returns true if the condition specified in the template is met, similar to the 'like' operation as in databases</td></tr>
 <tr><td>LikeRegexp</td><td>Return true if the condition specified by the regular expression is true</td></tr>
@@ -37,7 +37,6 @@ int    `position` - The position at which the desired character is located.
 Type: java.lang.String \
 The string with the desired character.
 ### Examples
-
 ```java
 Formula formula = new Formula("charAt('abcdf', 2)");
 String  str = engine.calc(formula, String.class);
@@ -60,7 +59,6 @@ String `suffix` - The suffix.
 Type: boolean \
 If the string ends with a suffix, then true, otherwise false.
 ### Examples
-
 ```java
 Formula formula = new Formula("endsWith('abcdf', 'df')");
 boolean isEndsWith = engine.calc(formula, Boolean.class);
@@ -84,7 +82,6 @@ String `string` - The input string.
 Type: java.lang.String \
 All digits contained in the string.
 ### Examples
-
 ```java
 Formula formula = new Formula("extractDigits('1a2b3c-45(6)d')");
 String result = engine.calc(formula, String.class);
@@ -131,7 +128,7 @@ assertEquals("+(123)456-789 01", result);
 Returns the index within string of the first occurrence of the specified substring.
 ### Syntax
 ```
-indexOf('abcdf', 'aaa')
+indexOf(string, substring)
 ```
 #### Incoming parameters
 <table>
@@ -143,9 +140,49 @@ indexOf('abcdf', 'aaa')
 Type: int \
 Position in the incoming string, or 0 if the substring was not found.
 ### Examples
-
 ```java
-Formula formula = new Formula("charAt('abcdf', 2)");
-String  str = engine.calc(formula, String.class);
-assertEquals("c", str);
+Formula formula = new Formula("indexOf('abcdf', 'aaa')");
+int pos = engine.calc(formula, Integer.class);
+assertEquals(-1, pos);
+
+formula = new Formula("indexOf('abcdf', 'ab')");
+pos = engine.calc(formula, Integer.class);
+assertEquals(0, pos);
+
+formula = new Formula("indexOf('abcdf', 'bc')");
+pos = engine.calc(formula, Integer.class);
+assertEquals(1, pos);
+```
+
+
+
+
+
+## <a name="isblank"></a> IsBlank
+Checks if string contain only whitespace characters or null.
+### Syntax
+```
+isBlank(string)
+```
+#### Incoming parameters
+<table>
+<tr><td>string</td>   <td>String</td><td>Incoming string</td></tr>
+</table>
+
+#### Output
+Type: boolean \
+true when string null or empty or contain white space characters.
+### Examples
+```java
+Formula formula = new Formula("isBlank('abcdf')");
+boolean isBlank = engine.calc(formula, Boolean.class);
+assertFalse(isBlank);
+
+formula = new Formula("isBlank(null)");
+isBlank = engine.calc(formula, Boolean.class);
+assertTrue(isBlank);
+
+formula = new Formula("isBlank(' \t\n ')");
+isBlank = engine.calc(formula, Boolean.class);
+assertTrue(isBlank);
 ```
