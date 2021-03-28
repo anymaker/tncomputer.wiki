@@ -6,8 +6,8 @@
 <tr><td>[[ExtractDigits   | String-Functions#extractdigits]]</td><td>Retrieves all digits from a string</td></tr>
 <tr><td>[[Format          | String-Functions#format]]</td>       <td>Formats a number into a string by mask</td></tr>
 <tr><td>[[IndexOf         | String-Functions#indexof]]</td>      <td>Returns the index within string of the first occurrence of the specified substring.</td></tr>
-<tr><td>[[IsBlank         | String-Functions#isblank]]</td><td>Checks if string contain only whitespace characters or null</td></tr>
-<tr><td>IsEmpty</td><td>Checks if a string is empty ('') or null.</td></tr>
+<tr><td>[[IsBlank         | String-Functions#isblank]]</td>      <td>Checks if string contain only whitespace characters or null</td></tr>
+<tr><td>[[IsEmpty         | String-Functions#isempty]]</td>      <td>Checks that the string contains no characters or null.</td></tr>
 <tr><td>Like</td><td>Returns true if the condition specified in the template is met, similar to the 'like' operation as in databases</td></tr>
 <tr><td>LikeRegexp</td><td>Return true if the condition specified by the regular expression is true</td></tr>
 <tr><td>LTrim</td><td>Remove leading whitespace</td></tr>
@@ -183,6 +183,43 @@ isBlank = engine.calc(formula, Boolean.class);
 assertTrue(isBlank);
 
 formula = new Formula("isBlank(' \t\n ')");
+isBlank = engine.calc(formula, Boolean.class);
+assertTrue(isBlank);
+```
+
+
+
+
+
+## <a name="isempty"></a> IsEmpty
+Checks that the string contains no characters or null.
+### Syntax
+```
+charAt(string, position)
+```
+#### Incoming parameters
+<table>
+<tr><td>string</td>   <td>String</td><td>Incoming string</td></tr>
+</table>
+
+#### Output
+Type: boolean \
+true when the string contains no characters or null.
+### Examples
+```java
+Formula formula = new Formula("isEmpty('abcdf')");
+boolean isBlank = engine.calc(formula, Boolean.class);
+assertFalse(isBlank);
+
+formula = new Formula("isEmpty(' ')");
+isBlank = engine.calc(formula, Boolean.class);
+assertFalse(isBlank);
+
+formula = new Formula("isEmpty('')");
+isBlank = engine.calc(formula, Boolean.class);
+assertTrue(isBlank);
+
+formula = new Formula("isEmpty(null)");
 isBlank = engine.calc(formula, Boolean.class);
 assertTrue(isBlank);
 ```
