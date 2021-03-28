@@ -8,7 +8,7 @@
 <tr><td>[[IndexOf         | String-Functions#indexof]]</td>      <td>Returns the index within string of the first occurrence of the specified substring.</td></tr>
 <tr><td>[[IsBlank         | String-Functions#isblank]]</td>      <td>Checks if string contain only whitespace characters or null</td></tr>
 <tr><td>[[IsEmpty         | String-Functions#isempty]]</td>      <td>Checks that the string contains no characters or null.</td></tr>
-<tr><td>Like</td><td>Returns true if the condition specified in the template is met, similar to the 'like' operation as in databases</td></tr>
+<tr><td>[[Like            | String-Functions#like]]</td>         <td>Returns true if the condition specified in the template is met, similar to the 'like' operation as in databases</td></tr>
 <tr><td>LikeRegexp</td><td>Return true if the condition specified by the regular expression is true</td></tr>
 <tr><td>LTrim</td><td>Remove leading whitespace</td></tr>
 <tr><td>NormalizeSpaces</td><td>Returned string with normalized spaces</td></tr>
@@ -32,9 +32,9 @@ charAt(string, position)
 ```
 #### Incoming parameters
 <table>
-<tr><th>Parameter Name</th><th>Type</th>  <th>require</th><th>Description</th>                                                                <th>Default Value</th></tr>
-<tr><td>string</td>        <td>String</td><td>Yes</td>    <td>The input string from which to extract the character at the given position.</td><td></td>             </tr>
-<tr><td>position</td>      <td>int</td>   <td>Yes</td>    <td>The position at which the desired character is located.</td>                    <td></td>             </tr>
+<tr><th>Parameter Name</th><th>Type</th>  <th>require</th><th>Description</th>                                                                   <th>Default Value</th></tr>
+<tr><td>string</td>        <td>String</td><td>Yes</td>    <td>The incoming string from which to extract the character at the given position.</td><td></td>             </tr>
+<tr><td>position</td>      <td>int</td>   <td>Yes</td>    <td>The position at which the desired character is located.</td>                       <td></td>             </tr>
 </table>
 
 #### Output
@@ -145,9 +145,9 @@ indexOf(string, substring)
 ```
 #### Incoming parameters
 <table>
-<tr><th>Parameter Name</th><th>Type</th>  <th>require</th><th>Description</th>                                 <th>Default Value</th></tr>
-<tr><td>string</td>        <td>String</td><td>Yes</td>    <td>Incoming string</td>                             <td></td>             </tr>
-<tr><td>substring</td>     <td>String</td><td>Yes</td>    <td>A substring to search for in an input string</td><td></td>             </tr>
+<tr><th>Parameter Name</th><th>Type</th>  <th>require</th><th>Description</th>                                    <th>Default Value</th></tr>
+<tr><td>string</td>        <td>String</td><td>Yes</td>    <td>Incoming string</td>                                <td></td>             </tr>
+<tr><td>substring</td>     <td>String</td><td>Yes</td>    <td>A substring to search for in an incoming string</td><td></td>             </tr>
 </table>
 
 #### Output
@@ -238,4 +238,32 @@ assertTrue(isBlank);
 formula = new Formula("isEmpty(null)");
 isBlank = engine.calc(formula, Boolean.class);
 assertTrue(isBlank);
+```
+
+
+
+
+
+## <a name="like"></a> Like
+Returns true if the condition specified in the template is met, similar to the 'like' operation as in databases.
+### Syntax
+```
+charAt(string, position)
+```
+#### Incoming parameters
+<table>
+<tr><th>Parameter Name</th><th>Type</th>  <th>require</th><th>Description</th>                                              <th>Default Value</th></tr>
+<tr><td>string</td>        <td>String</td><td>Yes</td>    <td>The incoming string to test.</td>                             <td></td>             </tr>
+<tr><td>template</td>      <td>String</td><td>Yes</td>    <td>expression, where<br>
+                                                              character '_' substitute any one characters<br>
+                                                              character '%' substitute more than one of any characters.</td><td></td>             </tr>
+</table>
+
+#### Output
+Type: boolean \
+True if the tested string matches the search expression.
+### Examples
+```java
+assertTrue(engine.calc(new Formula("like('abcdfab', 'a%b')"), Boolean.class));
+assertTrue(engine.calc(new Formula("like('abcdfabghc', 'a%b%c')"), Boolean.class));
 ```
