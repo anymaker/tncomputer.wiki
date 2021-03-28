@@ -4,7 +4,7 @@
 <tr><td>[[CharAt          | String-Functions#charat]]</td>       <td>Return one character from position. The first position has index 0</td></tr>
 <tr><td>[[EndsWith        | String-Functions#endswith]]</td>     <td>Tests if string ends with the specified suffix.</td></tr>
 <tr><td>[[ExtractDigits   | String-Functions#extractdigits]]</td><td>Retrieves all digits from a string</td></tr>
-<tr><td>Format</td><td>Formats a number into a string by mask</td></tr>
+<tr><td>[[Format          | String-Functions#format]]</td>       <td>Formats a number into a string by mask</td></tr>
 <tr><td>IndexOf</td><td>Returns the index within string of the first occurrence of the specified substring.</td></tr>
 <tr><td>IsBlank</td><td>Checks if string contain only whitespace characters or null</td></tr>
 <tr><td>IsEmpty</td><td>Checks if a string is empty ('') or null.</td></tr>
@@ -36,7 +36,7 @@ int    `position` - The position at which the desired character is located.
 #### Output
 Type: java.lang.String \
 The string with the desired character.
-#### Examples
+### Examples
 
 ```java
 Formula formula = new Formula("charAt('abcdf', 2)");
@@ -59,7 +59,7 @@ String `suffix` - The suffix.
 #### Output
 Type: boolean \
 If the string ends with a suffix, then true, otherwise false.
-#### Examples
+### Examples
 
 ```java
 Formula formula = new Formula("endsWith('abcdf', 'df')");
@@ -83,10 +83,47 @@ String `string` - The input string.
 #### Output
 Type: java.lang.String \
 All digits contained in the string.
-#### Examples
+### Examples
 
 ```java
 Formula formula = new Formula("extractDigits('1a2b3c-45(6)d')");
 String result = engine.calc(formula, String.class);
 assertEquals("123456", result);
+```
+
+
+
+
+
+## <a name="format"></a> Format
+Formats a number into a string by mask. \
+Sample: \
+&nbsp;&nbsp;number: 12345678901 \
+&nbsp;&nbsp;mask:   S(XXX)XXX-XXX XX \
+&nbsp;&nbsp;result: +(123)456-789 01 
+
+Where \
+&nbsp;&nbsp;'S' the sign holder, default character 'S'; \
+&nbsp;&nbsp;'X' the digit holder, default character 'X'. 
+### Syntax
+```
+format(value, mask, digitHolder, signHolder)
+```
+#### Incoming parameters
+<table>
+<tr><td>value</td>      <td>String</td><td>required</td>    <td>Incoming value to format</td><td></td></tr>
+<tr><td>mask</td>       <td>String</td><td>required</td>    <td>Mask to format</td>          <td></td></tr>
+<tr><td>digitHolder</td><td>String</td><td>non required</td><td>sign holder</td>             <td>'S'</td></tr>
+<tr><td>signHolder</td> <td>String</td><td>non required</td><td>digit holder</td>            <td>'X'</td></tr>
+</table>
+
+#### Output
+Type: java.lang.String \
+Formatted string.
+### Examples
+
+```java
+Formula formula = new Formula("format('12345678901', 'S(XXX)XXX-XXX XX')");
+String result = engine.calc(formula, String.class);
+assertEquals("+(123)456-789 01", result);
 ```
