@@ -5,7 +5,7 @@
 <tr><td>[[EndsWith        | String-Functions#endswith]]</td>     <td>Tests if string ends with the specified suffix.</td></tr>
 <tr><td>[[ExtractDigits   | String-Functions#extractdigits]]</td><td>Retrieves all digits from a string</td></tr>
 <tr><td>[[Format          | String-Functions#format]]</td>       <td>Formats a number into a string by mask</td></tr>
-<tr><td>IndexOf</td><td>Returns the index within string of the first occurrence of the specified substring.</td></tr>
+<tr><td>[[IndexOf         | String-Functions#indexof]]</td>      <td>Returns the index within string of the first occurrence of the specified substring.</td></tr>
 <tr><td>IsBlank</td><td>Checks if string contain only whitespace characters or null</td></tr>
 <tr><td>IsEmpty</td><td>Checks if a string is empty ('') or null.</td></tr>
 <tr><td>Like</td><td>Returns true if the condition specified in the template is met, similar to the 'like' operation as in databases</td></tr>
@@ -97,14 +97,10 @@ assertEquals("123456", result);
 
 ## <a name="format"></a> Format
 Formats a number into a string by mask. \
-Sample: \
+Example: \
 &nbsp;&nbsp;number: 12345678901 \
 &nbsp;&nbsp;mask:   S(XXX)XXX-XXX XX \
 &nbsp;&nbsp;result: +(123)456-789 01 
-
-Where \
-&nbsp;&nbsp;'S' the sign holder, default character 'S'; \
-&nbsp;&nbsp;'X' the digit holder, default character 'X'. 
 ### Syntax
 ```
 format(value, mask, digitHolder, signHolder)
@@ -113,17 +109,43 @@ format(value, mask, digitHolder, signHolder)
 <table>
 <tr><td>value</td>      <td>String</td><td>required</td>    <td>Incoming value to format</td><td></td></tr>
 <tr><td>mask</td>       <td>String</td><td>required</td>    <td>Mask to format</td>          <td></td></tr>
-<tr><td>digitHolder</td><td>String</td><td>non required</td><td>sign holder</td>             <td>'S'</td></tr>
-<tr><td>signHolder</td> <td>String</td><td>non required</td><td>digit holder</td>            <td>'X'</td></tr>
+<tr><td>digitHolder</td><td>String</td><td>non required</td><td>Sign holder</td>             <td>'S'</td></tr>
+<tr><td>signHolder</td> <td>String</td><td>non required</td><td>Digit holder</td>            <td>'X'</td></tr>
 </table>
 
 #### Output
 Type: java.lang.String \
 Formatted string.
 ### Examples
-
 ```java
 Formula formula = new Formula("format('12345678901', 'S(XXX)XXX-XXX XX')");
 String result = engine.calc(formula, String.class);
 assertEquals("+(123)456-789 01", result);
+```
+
+
+
+
+
+## <a name="indexof"></a> IndexOf
+Returns the index within string of the first occurrence of the specified substring.
+### Syntax
+```
+indexOf('abcdf', 'aaa')
+```
+#### Incoming parameters
+<table>
+<tr><td>string</td>   <td>String</td><td>required</td><td>Incoming string</td></tr>
+<tr><td>substring</td><td>String</td><td>required</td><td>A substring to search for in an input string</td></tr>
+</table>
+
+#### Output
+Type: int \
+Position in the incoming string, or 0 if the substring was not found.
+### Examples
+
+```java
+Formula formula = new Formula("charAt('abcdf', 2)");
+String  str = engine.calc(formula, String.class);
+assertEquals("c", str);
 ```
