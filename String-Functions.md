@@ -9,8 +9,8 @@
 <tr><td>[[IsBlank         | String-Functions#isblank]]</td>      <td>Checks if string contain only whitespace characters or null</td></tr>
 <tr><td>[[IsEmpty         | String-Functions#isempty]]</td>      <td>Checks that the string contains no characters or null.</td></tr>
 <tr><td>[[Like            | String-Functions#like]]</td>         <td>Returns true if the condition specified in the template is met, similar to the 'like' operation as in databases</td></tr>
-<tr><td>[[LikeRegexp      | String-Functions#likeregexp]]</td><td>Return true if the condition specified by the regular expression is true</td></tr>
-<tr><td>LTrim</td><td>Remove leading whitespace</td></tr>
+<tr><td>[[LikeRegexp      | String-Functions#likeregexp]]</td>   <td>Return true if the condition specified by the regular expression is true</td></tr>
+<tr><td>[[LTrim           | String-Functions#ltrim]]</td>        <td>Remove leading whitespace</td></tr>
 <tr><td>NormalizeSpaces</td><td>Returned string with normalized spaces</td></tr>
 <tr><td>PadLeft</td><td>Adds characters to the left of the string until the string reaches the specified length.</td></tr>
 <tr><td>PadRight</td><td>Adds characters to the right of the string until the string reaches the specified length.</td></tr>
@@ -287,9 +287,47 @@ likeRegexp(string, template)
 
 #### Output
 Type: boolean \
-True if the tested string matches the search expression.
+True if the tested string matches the search regexp expression.
 ### Examples
 ```java
 assertTrue(engine.calc(new Formula("likeRegexp('abcdfab', '^a.*b$')"), Boolean.class));
 assertTrue(engine.calc(new Formula("likeRegexp('abcdfabghc', '^a.*b.*c$')"), Boolean.class));
+```
+
+
+
+
+
+## <a name="ltrim"></a> LTrim
+Remove leading whitespace
+### Syntax
+```
+ltrim(string)
+```
+#### Incoming parameters
+<table>
+<tr><th>Parameter Name</th><th>Type</th>  <th>require</th><th>Description</th>    <th>Default Value</th></tr>
+<tr><td>string</td>        <td>String</td><td>Yes</td>    <td>Incoming string</td><td>null</td>         </tr>
+</table>
+
+#### Output
+Type: String \
+String without leading whitespace.
+### Examples
+```java
+Formula formula = new Formula("lTrim('   abcdef')");
+String result = engine.calc(formula, String.class);
+assertEquals("abcdef", result);
+
+formula = new Formula("lTrim('abcdef')");
+result = engine.calc(formula, String.class);
+assertEquals("abcdef", result);
+
+formula = new Formula("lTrim(null)");
+result = engine.calc(formula, String.class);
+assertNull(result);
+
+formula = new Formula("lTrim(' \t\n ')");
+result = engine.calc(formula, String.class);
+assertEquals("", result);
 ```
