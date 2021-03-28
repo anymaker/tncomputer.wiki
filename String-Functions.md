@@ -1,8 +1,8 @@
 
 ## String Functions
 <table>
-<tr><td>[[CharAt    | String-Functions#charat]]</td><td>Return one character from position. The first position has index 0</td></tr>
-<tr><td>EndWith</td><td>Tests if string ends with the specified suffix.</td></tr>
+<tr><td>[[CharAt     | String-Functions#charat]]</td><td>Return one character from position. The first position has index 0</td></tr>
+<tr><td>[[EndsWith   | String-Functions#endswith]]</td><td>Tests if string ends with the specified suffix.</td></tr>
 <tr><td>ExtractDigits</td><td>Retrieves all digits from a string</td></tr>
 <tr><td>Format</td><td>Formats a number into a string by mask</td></tr>
 <tr><td>IndexOf</td><td>Returns the index within string of the first occurrence of the specified substring.</td></tr>
@@ -34,6 +34,7 @@ charAt(string, position)
 String `string`   - The input string from which to extract the character at the given position.  \
 int    `position` - The position at which the desired character is located.
 #### Output
+Type: java.lang.String \
 The string with the desired character.
 #### Examples
 
@@ -41,4 +42,27 @@ The string with the desired character.
 Formula formula = new Formula("charAt('abcdf', 2)");
 String  str = engine.calc(formula, String.class);
 assertEquals("c", str);
+```
+
+
+
+
+## <a name="endswith"></a> EndsWith
+Tests if string ends with the specified suffix.
+### Syntax
+```
+endsWith(string, suffix)
+```
+#### Incoming parameters
+String `string` - The input string to test.  \
+String `suffix` - The suffix.
+#### Output
+Type: boolean \
+If the string ends with a suffix, then true, otherwise false.
+#### Examples
+
+```java
+Formula formula = new Formula("endsWith('abcdf', 'df')");
+boolean isEndsWith = engine.calc(formula, Boolean.class);
+assertTrue(isEndsWith);
 ```
