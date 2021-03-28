@@ -1,9 +1,9 @@
 
 ## String Functions
 <table>
-<tr><td>[[CharAt     | String-Functions#charat]]</td><td>Return one character from position. The first position has index 0</td></tr>
-<tr><td>[[EndsWith   | String-Functions#endswith]]</td><td>Tests if string ends with the specified suffix.</td></tr>
-<tr><td>ExtractDigits</td><td>Retrieves all digits from a string</td></tr>
+<tr><td>[[CharAt          | String-Functions#charat]]</td>       <td>Return one character from position. The first position has index 0</td></tr>
+<tr><td>[[EndsWith        | String-Functions#endswith]]</td>     <td>Tests if string ends with the specified suffix.</td></tr>
+<tr><td>[[ExtractDigits   | String-Functions#extractdigits]]</td><td>Retrieves all digits from a string</td></tr>
 <tr><td>Format</td><td>Formats a number into a string by mask</td></tr>
 <tr><td>IndexOf</td><td>Returns the index within string of the first occurrence of the specified substring.</td></tr>
 <tr><td>IsBlank</td><td>Checks if string contain only whitespace characters or null</td></tr>
@@ -65,4 +65,28 @@ If the string ends with a suffix, then true, otherwise false.
 Formula formula = new Formula("endsWith('abcdf', 'df')");
 boolean isEndsWith = engine.calc(formula, Boolean.class);
 assertTrue(isEndsWith);
+```
+
+
+
+
+
+## <a name="extractdigits"></a> ExtractDigits
+Retrieves all digits from a string. \
+The function does not extract the sign of a number.
+### Syntax
+```
+extractDigits(string)
+```
+#### Incoming parameters
+String `string` - The input string.
+#### Output
+Type: java.lang.String \
+All digits contained in the string.
+#### Examples
+
+```java
+Formula formula = new Formula("extractDigits('1a2b3c-45(6)d')");
+String result = engine.calc(formula, String.class);
+assertEquals("123456", result);
 ```
