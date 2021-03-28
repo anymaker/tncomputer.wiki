@@ -1,7 +1,7 @@
 
 ## String Functions
 <table>
-<tr><td>CharAt</td><td>Return one character from position. The first position has index 0</td></tr>
+<tr><td>[[CharAt    | String-Functions#charat]]</td><td>Return one character from position. The first position has index 0</td></tr>
 <tr><td>EndWith</td><td>Tests if string ends with the specified suffix.</td></tr>
 <tr><td>ExtractDigits</td><td>Retrieves all digits from a string</td></tr>
 <tr><td>Format</td><td>Formats a number into a string by mask</td></tr>
@@ -23,3 +23,22 @@
 <tr><td>Trim</td><td>Returns a string whose value is this string, with any leading and trailing</td></tr>
 <tr><td>TrimToNull</td><td>Returns a string without leading and trailing space or null if string is empty</td></tr>
 </table>
+
+## <a name="charat"></a> CharAt
+Return one character from position. The first position has index 0.
+### Syntax
+```
+charAt(string, position)
+```
+#### Incoming parameters
+String `string`   - The input string from which to extract the character at the given position.  \
+int    `position` - The position at which the desired character is located.
+#### Output
+The string with the desired character.
+#### Examples
+
+```java
+Formula formula = new Formula("charAt('abcdf', 2)");
+String  str = engine.calc(formula, String.class);
+assertEquals("c", str);
+```
