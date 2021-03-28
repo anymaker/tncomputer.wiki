@@ -31,8 +31,12 @@ Return one character from position. The first position has index 0.
 charAt(string, position)
 ```
 #### Incoming parameters
-String `string`   - The input string from which to extract the character at the given position.  \
-int    `position` - The position at which the desired character is located.
+<table>
+<tr><th>Parameter Name</th><th>Type</th>  <th>require</th><th>Description</th>                                                                <th>Default Value</th></tr>
+<tr><td>string</td>        <td>String</td><td>Yes</td>    <td>The input string from which to extract the character at the given position.</td><td></td>             </tr>
+<tr><td>position</td>      <td>int</td>   <td>Yes</td>    <td>The position at which the desired character is located.</td>                    <td></td>             </tr>
+</table>
+
 #### Output
 Type: java.lang.String \
 The string with the desired character.
@@ -53,8 +57,12 @@ Tests if string ends with the specified suffix.
 endsWith(string, suffix)
 ```
 #### Incoming parameters
-String `string` - The input string to test.  \
-String `suffix` - The suffix.
+<table>
+<tr><th>Parameter Name</th><th>Type</th>  <th>require</th><th>Description</th>            <th>Default Value</th></tr>
+<tr><td>string</td>        <td>String</td><td>Yes</td>    <td>Incoming string to test</td><td></td>             </tr>
+<tr><td>suffix</td>        <td>String</td><td>Yes</td>    <td>suffix</td>                 <td></td>             </tr>
+</table>
+
 #### Output
 Type: boolean \
 If the string ends with a suffix, then true, otherwise false.
@@ -77,7 +85,11 @@ The function does not extract the sign of a number.
 extractDigits(string)
 ```
 #### Incoming parameters
-String `string` - The input string.
+<table>
+<tr><th>Parameter Name</th><th>Type</th>  <th>require</th><th>Description</th>    <th>Default Value</th></tr>
+<tr><td>string</td>        <td>String</td><td>Yes</td>    <td>Incoming string</td><td>null</td>         </tr>
+</table>
+
 #### Output
 Type: java.lang.String \
 All digits contained in the string.
@@ -104,10 +116,11 @@ format(value, mask, digitHolder, signHolder)
 ```
 #### Incoming parameters
 <table>
-<tr><td>value</td>      <td>String</td><td>required</td>    <td>Incoming value to format</td><td></td></tr>
-<tr><td>mask</td>       <td>String</td><td>required</td>    <td>Mask to format</td>          <td></td></tr>
-<tr><td>digitHolder</td><td>String</td><td>non required</td><td>Sign holder</td>             <td>'S'</td></tr>
-<tr><td>signHolder</td> <td>String</td><td>non required</td><td>Digit holder</td>            <td>'X'</td></tr>
+<tr><th>Parameter Name</th><th>Type</th>  <th>require</th><th>Description</th>             <th>Default Value</th></tr>
+<tr><td>value</td>         <td>String</td><td>Yes</td>    <td>Incoming value to format</td><td></td>             </tr>
+<tr><td>mask</td>          <td>String</td><td>Yes</td>    <td>Mask to format</td>          <td></td>             </tr>
+<tr><td>digitHolder</td>   <td>String</td><td>No</td>     <td>Sign holder</td>             <td>'S'</td>          </tr>
+<tr><td>signHolder</td>    <td>String</td><td>No</td>     <td>Digit holder</td>            <td>'X'</td>          </tr>
 </table>
 
 #### Output
@@ -132,8 +145,9 @@ indexOf(string, substring)
 ```
 #### Incoming parameters
 <table>
-<tr><td>string</td>   <td>String</td><td>required</td><td>Incoming string</td></tr>
-<tr><td>substring</td><td>String</td><td>required</td><td>A substring to search for in an input string</td></tr>
+<tr><th>Parameter Name</th><th>Type</th>  <th>require</th><th>Description</th>                                 <th>Default Value</th></tr>
+<tr><td>string</td>        <td>String</td><td>Yes</td>    <td>Incoming string</td>                             <td></td>             </tr>
+<tr><td>substring</td>     <td>String</td><td>Yes</td>    <td>A substring to search for in an input string</td><td></td>             </tr>
 </table>
 
 #### Output
@@ -166,7 +180,8 @@ isBlank(string)
 ```
 #### Incoming parameters
 <table>
-<tr><td>string</td>   <td>String</td><td>Incoming string</td></tr>
+<tr><th>Parameter Name</th><th>Type</th>  <th>require</th><th>Description</th>    <th>Default Value</th></tr>
+<tr><td>string</td>        <td>String</td><td>Yes</td>    <td>Incoming string</td><td>null</td>         </tr>
 </table>
 
 #### Output
@@ -199,7 +214,8 @@ charAt(string, position)
 ```
 #### Incoming parameters
 <table>
-<tr><td>string</td>   <td>String</td><td>Incoming string</td></tr>
+<tr><th>Parameter Name</th><th>Type</th>  <th>require</th><th>Description</th>    <th>Default Value</th></tr>
+<tr><td>string</td>        <td>String</td><td>Yes</td>    <td>Incoming string</td><td>null</td>         </tr>
 </table>
 
 #### Output
