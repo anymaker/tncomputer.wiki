@@ -361,3 +361,35 @@ formula = new Formula("normalizeSpaces(' a b c d\nf ')");
 result = engine.calc(formula, String.class);
 assertEquals(" a b c d\nf ", result);
 ```
+
+
+
+
+
+## <a name="padleft"></a> PadLeft
+Adds characters to the left of the string until the string reaches the specified length.
+### Syntax
+```
+padLeft(string, quantity, sample)
+```
+#### Incoming parameters
+<table>
+<tr><th>Parameter Name</th><th>Type</th>  <th>require</th><th>Description</th>                                       <th>Default Value</th></tr>
+<tr><td>string</td>        <td>String</td><td>Yes</td>    <td>Incoming string</td>                                   <td>null</td>         </tr>
+<tr><td>quantity</td>      <td>int</td>   <td>Yes</td>    <td>Total length of the string after adding characters</td><td>null</td>         </tr>
+<tr><td>sample</td>        <td>String</td><td>Yes</td>    <td>Added symbols</td>                                     <td>null</td>         </tr>
+</table>
+
+#### Output
+Type: String \
+String with added characters.
+### Examples
+```java
+Formula formula = new Formula("padLeft('AAA', 10, 'B')");
+String result = engine.calc(formula, String.class);
+assertEquals("BBBBBBBAAA", result);
+
+formula = new Formula("padLeft('AAA', 2, 'B')");
+result = engine.calc(formula, String.class);
+assertEquals("AAA", result);
+```
