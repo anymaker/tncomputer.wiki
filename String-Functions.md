@@ -47,7 +47,7 @@ Formula formula = new Formula("charAt('abcdf', 2)");
 String  str = engine.calc(formula, String.class);
 assertEquals("c", str);
 ```
-
+<br>
 
 
 
@@ -73,7 +73,7 @@ Formula formula = new Formula("endsWith('abcdf', 'df')");
 boolean isEndsWith = engine.calc(formula, Boolean.class);
 assertTrue(isEndsWith);
 ```
-
+<br>
 
 
 
@@ -100,7 +100,7 @@ Formula formula = new Formula("extractDigits('1a2b3c-45(6)d')");
 String result = engine.calc(formula, String.class);
 assertEquals("123456", result);
 ```
-
+<br>
 
 
 
@@ -133,7 +133,7 @@ Formula formula = new Formula("format('12345678901', 'S(XXX)XXX-XXX XX')");
 String result = engine.calc(formula, String.class);
 assertEquals("+(123)456-789 01", result);
 ```
-
+<br>
 
 
 
@@ -168,7 +168,7 @@ formula = new Formula("indexOf('abcdf', 'bc')");
 pos = engine.calc(formula, Integer.class);
 assertEquals(1, pos);
 ```
-
+<br>
 
 
 
@@ -202,7 +202,7 @@ formula = new Formula("isBlank(' \t\n ')");
 isBlank = engine.calc(formula, Boolean.class);
 assertTrue(isBlank);
 ```
-
+<br>
 
 
 
@@ -240,7 +240,7 @@ formula = new Formula("isEmpty(null)");
 isBlank = engine.calc(formula, Boolean.class);
 assertTrue(isBlank);
 ```
-
+<br>
 
 
 
@@ -268,7 +268,7 @@ True if the tested string matches the search expression.
 assertTrue(engine.calc(new Formula("like('abcdfab', 'a%b')"), Boolean.class));
 assertTrue(engine.calc(new Formula("like('abcdfabghc', 'a%b%c')"), Boolean.class));
 ```
-
+<br>
 
 
 
@@ -294,7 +294,7 @@ True if the tested string matches the search regexp expression.
 assertTrue(engine.calc(new Formula("likeRegexp('abcdfab', '^a.*b$')"), Boolean.class));
 assertTrue(engine.calc(new Formula("likeRegexp('abcdfabghc', '^a.*b.*c$')"), Boolean.class));
 ```
-
+<br>
 
 
 
@@ -332,7 +332,7 @@ formula = new Formula("lTrim(' \t\n ')");
 result = engine.calc(formula, String.class);
 assertEquals("", result);
 ```
-
+<br>
 
 
 
@@ -362,7 +362,7 @@ formula = new Formula("normalizeSpaces(' a b c d\nf ')");
 result = engine.calc(formula, String.class);
 assertEquals(" a b c d\nf ", result);
 ```
-
+<br>
 
 
 
@@ -394,7 +394,7 @@ formula = new Formula("padLeft('AAA', 2, 'B')");
 result = engine.calc(formula, String.class);
 assertEquals("AAA", result);
 ```
-
+<br>
 
 
 
@@ -426,7 +426,7 @@ formula = new Formula("padRight('AAA', 2, 'B')");
 result = engine.calc(formula, String.class);
 assertEquals("AAA", result);
 ```
-
+<br>
 
 
 
@@ -452,7 +452,7 @@ formula = new Formula("removeSpaces(' a b c d f ')");
 result = engine.calc(formula, String.class);
 assertEquals("abcdf", result);
 ```
-
+<br>
 
 
 
@@ -478,7 +478,7 @@ formula = new Formula("removeWhitespaces(' a b\nc\td f ')");
 result = engine.calc(formula, String.class);
 assertEquals("abcdf", result);
 ```
-
+<br>
 
 
 
@@ -506,7 +506,7 @@ Formula formula = new Formula("replace('abcdefbcgh', 'bc', 'BC')");
 String res = engine.calc(formula, String.class);
 assertEquals("aBCdefBCgh", res);
 ```
-
+<br>
 
 
 
@@ -532,7 +532,7 @@ Formula formula = new Formula("rTrim('abcdef   ')");
 String result = engine.calc(formula, String.class);
 assertEquals("abcdef", result);
 ```
-
+<br>
 
 
 
@@ -563,7 +563,7 @@ formula = new Formula("startsWith('abcdf', 'df')");
 isEndWith = engine.calc(formula, Boolean.class);
 assertFalse(isEndWith);
 ```
-
+<br>
 
 
 
@@ -625,7 +625,7 @@ formula = new Formula("substring('abcdefgh', 5, -20)");
 res = engine.calc(formula, String.class);
 assertEquals("abcde", res);
 ```
-
+<br>
 
 
 
@@ -645,7 +645,7 @@ toString(string)
 #### Output
 Type: String \
 The value as string.
-
+<br>
 
 
 
@@ -671,7 +671,7 @@ Formula formula = new Formula("trim('   abcdef   ')");
 String  result = engine.calc(formula, String.class);
 assertEquals("abcdef", result);
 ```
-
+<br>
 
 
 
@@ -709,3 +709,4 @@ formula = new Formula("trimToNull('    ')");
 result = engine.calc(formula, String.class);
 assertEquals(null, result);
 ```
+<br>
