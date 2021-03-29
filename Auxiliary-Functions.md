@@ -10,7 +10,7 @@
 
 
 ## <a name="decode"></a>Decode
-Provide switch-case-default functionality.
+Provide switch-case-default and case-when-default functionality.
 ### Syntax
 ```
 decode(expression, caseValue, returnValue [, caseValue, returnValue] [, default])
