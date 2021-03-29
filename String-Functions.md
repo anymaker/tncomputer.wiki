@@ -12,8 +12,8 @@
 <tr><td>[[LikeRegexp      | String-Functions#likeregexp]]</td>     <td>Return true if the condition specified by the regular expression is true</td></tr>
 <tr><td>[[LTrim           | String-Functions#ltrim]]</td>          <td>Remove leading whitespace</td></tr>
 <tr><td>[[NormalizeSpaces | String-Functions#normalizespaces]]</td><td>Returned string with normalized spaces</td></tr>
-<tr><td>PadLeft</td><td>Adds characters to the left of the string until the string reaches the specified length.</td></tr>
-<tr><td>PadRight</td><td>Adds characters to the right of the string until the string reaches the specified length.</td></tr>
+<tr><td>[[PadLeft         | String-Functions#padleft]]</td>        <td>Adds characters to the left of the string until the string reaches the specified length.</td></tr>
+<tr><td>[[PadRight        | String-Functions#padright]]</td>       <td>Adds characters to the right of the string until the string reaches the specified length.</td></tr>
 <tr><td>RemoveSpaces</td><td>Remove all space characters</td></tr>
 <tr><td>RemoveWhitespaces</td><td>Remove all whitespaces characters</td></tr>
 <tr><td>Replace</td><td>Returns a string resulting from replacing all occurrences of oldString in this string with newString.</td></tr>
@@ -390,6 +390,38 @@ String result = engine.calc(formula, String.class);
 assertEquals("BBBBBBBAAA", result);
 
 formula = new Formula("padLeft('AAA', 2, 'B')");
+result = engine.calc(formula, String.class);
+assertEquals("AAA", result);
+```
+
+
+
+
+
+## <a name="padright"></a> PadRight
+Adds characters to the right of the string until the string reaches the specified length.
+### Syntax
+```
+padRight(string, quantity, sample)
+```
+#### Incoming parameters
+<table>
+<tr><th>Parameter Name</th><th>Type</th>  <th>require</th><th>Description</th>                                       <th>Default Value</th></tr>
+<tr><td>string</td>        <td>String</td><td>Yes</td>    <td>Incoming string</td>                                   <td>null</td>         </tr>
+<tr><td>quantity</td>      <td>int</td>   <td>Yes</td>    <td>Total length of the string after adding characters</td><td>null</td>         </tr>
+<tr><td>sample</td>        <td>String</td><td>Yes</td>    <td>Added symbols</td>                                     <td>null</td>         </tr>
+</table>
+
+#### Output
+Type: String \
+String with added characters.
+### Examples
+```java
+Formula formula = new Formula("padRight('AAA', 10, 'B')");
+String result = engine.calc(formula, String.class);
+assertEquals("AAABBBBBBB", result);
+
+formula = new Formula("padRight('AAA', 2, 'B')");
 result = engine.calc(formula, String.class);
 assertEquals("AAA", result);
 ```
