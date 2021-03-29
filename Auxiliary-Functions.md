@@ -7,6 +7,7 @@
 <tr><td>[[Length    | Auxiliary-Functions#length]]</td><td>Returns the length of the object, or -1 if not applicable</td></tr>
 <tr><td>[[Nvl       | Auxiliary-Functions#nvl]]</td><td>Return substitute if value is null</td></tr>
 </table>
+<br>
 
 
 ## <a name="decode"></a>Decode
@@ -62,6 +63,10 @@ assertEquals("aaa", str);
     assertEquals("resultB", str);
   }
 ```
+<br>
+
+
+
 
 
 ## <a name="ifnn"></a> IfNotNull
@@ -85,6 +90,7 @@ assertEquals("aaa", str);
 String str = engine.calc("   'aaa' + ifnn('not null', ' ' + 'bbb'   ", String.class);
 assertEquals("aaa bbb", str);
 ```
+<br>
 
 
 
@@ -121,6 +127,8 @@ data.put("map", map);
 len = engine.calc("   length(.map)   ", data, Integer.class);
 assertEquals(2, len);
 ```
+<br>
+
 
 
 
@@ -140,3 +148,4 @@ assertEquals("aaa bbb", str);
 str = engine.calc("   'aaa ' + nvl('no null', ' ' + 'bbb')   ", String.class);
 assertEquals("aaa no null", str);
 ```
+<br>
