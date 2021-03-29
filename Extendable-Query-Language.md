@@ -99,7 +99,9 @@ You will get: {stepOne: {stepTwo: 2}}
 
      isFirstRow
 
-  null, true, false - this is a functions without parameters.
+  `null`, `true`, `false` - this is a functions without parameters.
   Different data source can understand different functions.
   You can specify own functions - see below.
+                       
 
+  Function name is not case sensitive. You can write `Null` or `nUll` or `NULL` - it's all the same function.
