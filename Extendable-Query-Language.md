@@ -2,14 +2,17 @@
 ## Formula specification
 
   See test [Demo.java](https://github.com/anymaker/tncomputer/blob/master/test/a2u/tn/utils/computer/Demo.java), where demonstrated possibilities.
+<br>
 
 ###  Numeric literal
 
       125    125.2
+<br>
 
 ###  String literal
 
       'string'
+<br>
 
 ###  Operations
 
@@ -26,6 +29,7 @@
       <=    less or equal                         2 <= 2          true
       ,     add to list                           1, 2            [1,2]
       in    is in list                            2 in (1,2,3)    true
+<br>
 
 ###  Pointer to data
 
@@ -48,7 +52,7 @@ You will get **2**
 **formula:** .stepOne.stepTwo
 
 You will get array **[2, 3]**
-
+<br>
 
 
 
@@ -77,6 +81,8 @@ You will get array **[2, 3]**
 You will get: {stepOne: {stepTwo: 2}}
 
   In a filter you can use any operations and any functions.
+<br>
+
 
 
 ###  Functions
