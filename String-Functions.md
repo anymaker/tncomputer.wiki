@@ -20,8 +20,9 @@
 <tr><td>[[RTrim             | String-Functions#rtrim]]</td>            <td>Remove trailing whitespace</td></tr>
 <tr><td>[[StartsWith        | String-Functions#startswith]]</td>       <td>Tests if string starts with the specified prefix.</td></tr>
 <tr><td>[[Substring         | String-Functions#substring]]</td>        <td>Returns a string that is a substring of this string.</td></tr>
-<tr><td>Trim</td><td>Returns a string whose value is this string, with any leading and trailing</td></tr>
-<tr><td>TrimToNull</td><td>Returns a string without leading and trailing space or null if string is empty</td></tr>
+<tr><td>[[ToString          | String-Functions#tostring]]</td>         <td>Convert any value to String</td></tr>
+<tr><td>[[Trim              | String-Functions#trim]]</td>             <td>Returns a string whose value is this string, without leading and trailing whitespace characters</td></tr>
+<tr><td>[[TrimToNull        | String-Functions#trimtonull]]</td>       <td>Returns a string without leading and trailing whitespace characters or null if string is empty</td></tr>
 </table>
 
 ## <a name="charat"></a> CharAt
@@ -623,4 +624,88 @@ assertEquals("defgh", res);
 formula = new Formula("substring('abcdefgh', 5, -20)");
 res = engine.calc(formula, String.class);
 assertEquals("abcde", res);
+```
+
+
+
+
+
+## <a name="tostring"></a> ToString
+Convert any value to String
+### Syntax
+```
+toString(string)
+```
+#### Incoming parameters
+<table>
+<tr><th>Parameter Name</th><th>Type</th>  <th>require</th><th>Description</th>    <th>Default Value</th></tr>
+<tr><td>string</td>        <td>String</td><td>Yes</td>    <td>Incoming string</td><td>null</td>         </tr>
+</table>
+
+#### Output
+Type: String \
+The value as string.
+
+
+
+
+
+## <a name="trim"></a> Trim
+Returns a string whose value is this string, without leading and trailing whitespace characters
+### Syntax
+```
+trim(string)
+```
+#### Incoming parameters
+<table>
+<tr><th>Parameter Name</th><th>Type</th>  <th>require</th><th>Description</th>    <th>Default Value</th></tr>
+<tr><td>string</td>        <td>String</td><td>Yes</td>    <td>Incoming string</td><td>null</td>         </tr>
+</table>
+
+#### Output
+Type: String \
+String without leading and trailing whitespace characters.
+### Examples
+```java
+Formula formula = new Formula("trim('   abcdef   ')");
+String  result = engine.calc(formula, String.class);
+assertEquals("abcdef", result);
+```
+
+
+
+
+
+## <a name="trimtonull"></a> TrimToNull
+Returns a string without leading and trailing whitespace characters or null if string is empty
+### Syntax
+```
+trimToNull(string)
+```
+#### Incoming parameters
+<table>
+<tr><th>Parameter Name</th><th>Type</th>  <th>require</th><th>Description</th>    <th>Default Value</th></tr>
+<tr><td>string</td>        <td>String</td><td>Yes</td>    <td>Incoming string</td><td>null</td>         </tr>
+</table>
+
+#### Output
+Type: String \
+String without leading and trailing whitespace characters or null if string is empty.
+### Examples
+```java
+Formula formula = new Formula("trimToNull('   abcdef  ')");
+String result = engine.calc(formula, String.class);
+assertEquals("abcdef", result);
+
+formula = new Formula("trimToNull(null)");
+result = engine.calc(formula, String.class);
+assertNull(result);
+
+formula = new Formula("trimToNull(' \t\n ')");
+result = engine.calc(formula, String.class);
+assertEquals(null, result);
+
+formula = new Formula("trimToNull('    ')");
+result = engine.calc(formula, String.class);
+assertEquals(null, result);
 ```
