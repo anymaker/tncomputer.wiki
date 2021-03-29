@@ -24,6 +24,8 @@
 <tr><td>[[Trim              | String-Functions#trim]]</td>             <td>Returns a string whose value is this string, without leading and trailing whitespace characters</td></tr>
 <tr><td>[[TrimToNull        | String-Functions#trimtonull]]</td>       <td>Returns a string without leading and trailing whitespace characters or null if string is empty</td></tr>
 </table>
+<br>
+
 
 ## <a name="charat"></a> CharAt
 Return one character from position. The first position has index 0.
