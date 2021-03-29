@@ -1,17 +1,17 @@
 
 ## String Functions
 <table>
-<tr><td>[[CharAt          | String-Functions#charat]]</td>       <td>Return one character from position. The first position has index 0</td></tr>
-<tr><td>[[EndsWith        | String-Functions#endswith]]</td>     <td>Tests if string ends with the specified suffix.</td></tr>
-<tr><td>[[ExtractDigits   | String-Functions#extractdigits]]</td><td>Retrieves all digits from a string</td></tr>
-<tr><td>[[Format          | String-Functions#format]]</td>       <td>Formats a number into a string by mask</td></tr>
-<tr><td>[[IndexOf         | String-Functions#indexof]]</td>      <td>Returns the index within string of the first occurrence of the specified substring.</td></tr>
-<tr><td>[[IsBlank         | String-Functions#isblank]]</td>      <td>Checks if string contain only whitespace characters or null</td></tr>
-<tr><td>[[IsEmpty         | String-Functions#isempty]]</td>      <td>Checks that the string contains no characters or null.</td></tr>
-<tr><td>[[Like            | String-Functions#like]]</td>         <td>Returns true if the condition specified in the template is met, similar to the 'like' operation as in databases</td></tr>
-<tr><td>[[LikeRegexp      | String-Functions#likeregexp]]</td>   <td>Return true if the condition specified by the regular expression is true</td></tr>
-<tr><td>[[LTrim           | String-Functions#ltrim]]</td>        <td>Remove leading whitespace</td></tr>
-<tr><td>NormalizeSpaces</td><td>Returned string with normalized spaces</td></tr>
+<tr><td>[[CharAt          | String-Functions#charat]]</td>         <td>Return one character from position. The first position has index 0</td></tr>
+<tr><td>[[EndsWith        | String-Functions#endswith]]</td>       <td>Tests if string ends with the specified suffix.</td></tr>
+<tr><td>[[ExtractDigits   | String-Functions#extractdigits]]</td>  <td>Retrieves all digits from a string</td></tr>
+<tr><td>[[Format          | String-Functions#format]]</td>         <td>Formats a number into a string by mask</td></tr>
+<tr><td>[[IndexOf         | String-Functions#indexof]]</td>        <td>Returns the index within string of the first occurrence of the specified substring.</td></tr>
+<tr><td>[[IsBlank         | String-Functions#isblank]]</td>        <td>Checks if string contain only whitespace characters or null</td></tr>
+<tr><td>[[IsEmpty         | String-Functions#isempty]]</td>        <td>Checks that the string contains no characters or null.</td></tr>
+<tr><td>[[Like            | String-Functions#like]]</td>           <td>Returns true if the condition specified in the template is met, similar to the 'like' operation as in databases</td></tr>
+<tr><td>[[LikeRegexp      | String-Functions#likeregexp]]</td>     <td>Return true if the condition specified by the regular expression is true</td></tr>
+<tr><td>[[LTrim           | String-Functions#ltrim]]</td>          <td>Remove leading whitespace</td></tr>
+<tr><td>[[NormalizeSpaces | String-Functions#normalizespaces]]</td><td>Returned string with normalized spaces</td></tr>
 <tr><td>PadLeft</td><td>Adds characters to the left of the string until the string reaches the specified length.</td></tr>
 <tr><td>PadRight</td><td>Adds characters to the right of the string until the string reaches the specified length.</td></tr>
 <tr><td>RemoveSpaces</td><td>Remove all space characters</td></tr>
@@ -330,4 +330,34 @@ assertNull(result);
 formula = new Formula("lTrim(' \t\n ')");
 result = engine.calc(formula, String.class);
 assertEquals("", result);
+```
+
+
+
+
+
+## <a name="normalizespaces"></a> NormalizeSpaces
+Returned string with normalized spaces
+### Syntax
+```
+normalizeSpaces(string)
+```
+#### Incoming parameters
+<table>
+<tr><th>Parameter Name</th><th>Type</th>  <th>require</th><th>Description</th>    <th>Default Value</th></tr>
+<tr><td>string</td>        <td>String</td><td>Yes</td>    <td>Incoming string</td><td>null</td>         </tr>
+</table>
+
+#### Output
+Type: String \
+String with normalized spaces.
+### Examples
+```java
+Formula formula = new Formula("normalizeSpaces('a b   cd  f')");
+String result = engine.calc(formula, String.class);
+assertEquals("a b cd f", result);
+
+formula = new Formula("normalizeSpaces(' a b c d\nf ')");
+result = engine.calc(formula, String.class);
+assertEquals(" a b c d\nf ", result);
 ```
