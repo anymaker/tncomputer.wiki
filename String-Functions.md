@@ -18,8 +18,8 @@
 <tr><td>[[RemoveWhitespaces | String-Functions#removewhitespaces]]</td><td>Remove all whitespaces characters</td></tr>
 <tr><td>[[Replace           | String-Functions#replace]]</td>          <td>Returns a string resulting from replacing all occurrences of oldString in this string with newString.</td></tr>
 <tr><td>[[RTrim             | String-Functions#rtrim]]</td>            <td>Remove trailing whitespace</td></tr>
-<tr><td>StartsWith</td><td>Tests if string starts with the specified prefix.</td></tr>
-<tr><td>Substring</td><td>Returns a string that is a substring of this string.</td></tr>
+<tr><td>[[StartsWith        | String-Functions#startswith]]</td>       <td>Tests if string starts with the specified prefix.</td></tr>
+<tr><td>[[Substring         | String-Functions#substring]]</td>        <td>Returns a string that is a substring of this string.</td></tr>
 <tr><td>Trim</td><td>Returns a string whose value is this string, with any leading and trailing</td></tr>
 <tr><td>TrimToNull</td><td>Returns a string without leading and trailing space or null if string is empty</td></tr>
 </table>
