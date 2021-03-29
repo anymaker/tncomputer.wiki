@@ -53,6 +53,7 @@ You will get **2**
 
 You will get array **[2, 3]**
 <br>
+<br>
 
 
 
@@ -81,7 +82,8 @@ You will get array **[2, 3]**
 You will get: {stepOne: {stepTwo: 2}}
 
   In a filter you can use any operations and any functions.
-<br>
+  <br>
+  <br>
 
 
 
