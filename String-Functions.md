@@ -16,8 +16,8 @@
 <tr><td>[[PadRight          | String-Functions#padright]]</td>         <td>Adds characters to the right of the string until the string reaches the specified length.</td></tr>
 <tr><td>[[RemoveSpaces      | String-Functions#removespaces]]</td>     <td>Remove all space characters</td></tr>
 <tr><td>[[RemoveWhitespaces | String-Functions#removewhitespaces]]</td><td>Remove all whitespaces characters</td></tr>
-<tr><td>Replace</td><td>Returns a string resulting from replacing all occurrences of oldString in this string with newString.</td></tr>
-<tr><td>RTrim</td><td>Remove trailing whitespace</td></tr>
+<tr><td>[[Replace           | String-Functions#replace]]</td>          <td>Returns a string resulting from replacing all occurrences of oldString in this string with newString.</td></tr>
+<tr><td>[[RTrim             | String-Functions#rtrim]]</td>            <td>Remove trailing whitespace</td></tr>
 <tr><td>StartsWith</td><td>Tests if string starts with the specified prefix.</td></tr>
 <tr><td>Substring</td><td>Returns a string that is a substring of this string.</td></tr>
 <tr><td>Trim</td><td>Returns a string whose value is this string, with any leading and trailing</td></tr>
@@ -476,4 +476,151 @@ String without whitespaces characters
 formula = new Formula("removeWhitespaces(' a b\nc\td f ')");
 result = engine.calc(formula, String.class);
 assertEquals("abcdf", result);
+```
+
+
+
+
+
+## <a name="replace"></a> Replace
+Returns a string resulting from replacing all occurrences of oldString in this string with newString.
+### Syntax
+```
+padRight(string, oldString, newString)
+```
+#### Incoming parameters
+<table>
+<tr><th>Parameter Name</th><th>Type</th>  <th>require</th><th>Description</th>    <th>Default Value</th></tr>
+<tr><td>string</td>        <td>String</td><td>Yes</td>    <td>Incoming string</td><td>null</td>         </tr>
+<tr><td>oldString</td>     <td>String</td><td>Yes</td>    <td>The old string</td> <td>null</td>         </tr>
+<tr><td>newString</td>     <td>String</td><td>Yes</td>    <td>The new string</td> <td>null</td>         </tr>
+</table>
+
+#### Output
+Type: String \
+String with replaced characters.
+### Examples
+```java
+Formula formula = new Formula("replace('abcdefbcgh', 'bc', 'BC')");
+String res = engine.calc(formula, String.class);
+assertEquals("aBCdefBCgh", res);
+```
+
+
+
+
+
+## <a name="rtrim"></a> RTrim
+Remove trailing whitespace
+### Syntax
+```
+rtrim(string)
+```
+#### Incoming parameters
+<table>
+<tr><th>Parameter Name</th><th>Type</th>  <th>require</th><th>Description</th>    <th>Default Value</th></tr>
+<tr><td>string</td>        <td>String</td><td>Yes</td>    <td>Incoming string</td><td>null</td>         </tr>
+</table>
+
+#### Output
+Type: String \
+String without trailing whitespace.
+### Examples
+```java
+Formula formula = new Formula("rTrim('abcdef   ')");
+String result = engine.calc(formula, String.class);
+assertEquals("abcdef", result);
+```
+
+
+
+
+
+## <a name="startswith"></a> StartsWith
+Tests if string starts with the specified prefix.
+### Syntax
+```
+startsWith(string, prefix)
+```
+#### Incoming parameters
+<table>
+<tr><th>Parameter Name</th><th>Type</th>  <th>require</th><th>Description</th>            <th>Default Value</th></tr>
+<tr><td>string</td>        <td>String</td><td>Yes</td>    <td>Incoming string to test</td><td></td>             </tr>
+<tr><td>prefix</td>        <td>String</td><td>Yes</td>    <td>Prefix</td>                 <td></td>             </tr>
+</table>
+
+#### Output
+Type: boolean \
+If the string starts with a prefix, then true, otherwise false.
+### Examples
+```java
+Formula formula = new Formula("startsWith('abcdf', 'ab')");
+boolean isEndWith = engine.calc(formula, Boolean.class);
+assertTrue(isEndWith);
+
+formula = new Formula("startsWith('abcdf', 'df')");
+isEndWith = engine.calc(formula, Boolean.class);
+assertFalse(isEndWith);
+```
+
+
+
+
+
+## <a name="substring"></a> Substring
+Returns a string that is a substring of this string. \
+Without any exception when the index goes out of bound. \
+The start and length can be less than zero. In this case, the calculation is carried out from the end.
+### Syntax
+```
+substring(string, start, length)
+```
+#### Incoming parameters
+<table>
+<tr><th>Parameter Name</th><th>Type</th>  <th>require</th><th>Description</th>        <th>Default Value</th></tr>
+<tr><td>string</td>        <td>String</td><td>Yes</td>    <td>The incoming string</td><td></td>             </tr>
+<tr><td>start</td>         <td>int</td>   <td>Yes</td>    <td>The start position</td> <td></td>             </tr>
+<tr><td>length</td>        <td>int</td>   <td>Yes</td>    <td>Length of substring</td><td></td>             </tr>
+</table>
+
+#### Output
+Type: java.lang.String \
+A substring from the incoming string.
+### Examples
+```java
+Formula formula = new Formula("substring('abcdefgh', 0, 2)");
+String res = engine.calc(formula, String.class);
+assertEquals("ab", res);
+
+formula = new Formula("substring('abcdefgh', 2, 5)");
+res = engine.calc(formula, String.class);
+assertEquals("cdefg", res);
+
+formula = new Formula("substring('abcdefgh', 2, 50)");
+res = engine.calc(formula, String.class);
+assertEquals("cdefgh", res);
+
+formula = new Formula("substring('abcdefgh', 20, 50)");
+res = engine.calc(formula, String.class);
+assertEquals("", res);
+
+formula = new Formula("substring('abcdefgh', -5, 2)");
+res = engine.calc(formula, String.class);
+assertEquals("de", res);
+
+formula = new Formula("substring('abcdefgh', -5, -2)");
+res = engine.calc(formula, String.class);
+assertEquals("bc", res);
+
+formula = new Formula("substring('abcdefgh', -50, 2)");
+res = engine.calc(formula, String.class);
+assertEquals("", res);
+
+formula = new Formula("substring('abcdefgh', -5, 20)");
+res = engine.calc(formula, String.class);
+assertEquals("defgh", res);
+
+formula = new Formula("substring('abcdefgh', 5, -20)");
+res = engine.calc(formula, String.class);
+assertEquals("abcde", res);
 ```
