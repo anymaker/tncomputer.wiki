@@ -8,8 +8,8 @@
       <li>[[Functions            | Computing-Functions]]
         <ul>
           <li>[[Static Values       | Computing-Functions-StaticValues]]</li>
-          <li>[[For Collections     | Computing-Functions-for-Collections]]</li>
-          <li>[[Into Collection     | Computing-Functions-Into-Collection]]</li>
+          <li>[[For Collections     | Computing-Functions-ForCollections]]</li>
+          <li>[[Into Collection     | Computing-Functions-IntoCollection]]</li>
           <li>[[Auxiliary Functions | Computing-Functions-Auxiliary]]</li>
           <li>[[Datetime Functions  | Computing-Functions-Datetime]]</li>
           <li>[[String Functions    | Computing-Functions-Strings]]</li>
