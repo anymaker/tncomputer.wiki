@@ -42,7 +42,7 @@ and the index of the currently processed row can be obtained using the `ctx.getR
 
 
 ### 3. Define incoming function parameters
-ОDetermining the input parameters allows the calculator to check which parameters were received at the input,
+Determining the input parameters allows the calculator to check which parameters were received at the input,
 convert them to the requested type, and give clear messages about errors in the call parameters.
 
 If the function takes parameters, then you need to override the `initParameters` method.
