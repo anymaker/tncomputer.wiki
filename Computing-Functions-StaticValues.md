@@ -1,10 +1,10 @@
 # Functions that Return Static Values
 
 <table>
-<tr><td>[[Null|Functions-that-Return-Static-Values#null]]</td><td>Return null value</td></tr>
-<tr><td>[[Nil|Functions-that-Return-Static-Values#nil]]</td><td>Return null value such as Null. Use it when you can't save "null" in interface</td></tr>
-<tr><td>[[True|Functions-that-Return-Static-Values#true]]</td><td>Return boolean value 'true'</td></tr>
-<tr><td>[[False|Functions-that-Return-Static-Values#false]]</td><td>Return boolean value 'false'</td></tr>
+<tr><td>[[Null |Computing-Functions-StaticValues#null]]</td> <td>Return null value</td></tr>
+<tr><td>[[Nil  |Computing-Functions-StaticValues#nil]]</td>  <td>Return null value such as Null. Use it when you can't save "null" in interface</td></tr>
+<tr><td>[[True |Computing-Functions-StaticValues#true]]</td> <td>Return boolean value 'true'</td></tr>
+<tr><td>[[False|Computing-Functions-StaticValues#false]]</td><td>Return boolean value 'false'</td></tr>
 </table>
 
 ## <a name="null"></a>Null

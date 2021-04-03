@@ -1,11 +1,11 @@
 ## Auxiliary Functions
 
 <table>
-<tr><td>[[Decode    | Auxiliary-Functions#decode]]</td><td>Provide switch-case-default functionality</td></tr>
-<tr><td>[[Ifnn      | Auxiliary-Functions#ifnn]]</td><td>Return value, if checked value is not null. Short synonym for function IfNotNull</td></tr>
-<tr><td>[[IfNotNull | Auxiliary-Functions#ifnn]]</td><td>Return value, if checked value is not null</td></tr>
-<tr><td>[[Length    | Auxiliary-Functions#length]]</td><td>Returns the length of the object, or -1 if not applicable</td></tr>
-<tr><td>[[Nvl       | Auxiliary-Functions#nvl]]</td><td>Return substitute if value is null</td></tr>
+<tr><td>[[Decode    | Computing-Functions-Strings#decode]]</td><td>Provide switch-case-default functionality</td></tr>
+<tr><td>[[Ifnn      | Computing-Functions-Strings#ifnn]]</td>  <td>Return value, if checked value is not null. Short synonym for function IfNotNull</td></tr>
+<tr><td>[[IfNotNull | Computing-Functions-Strings#ifnn]]</td>  <td>Return value, if checked value is not null</td></tr>
+<tr><td>[[Length    | Computing-Functions-Strings#length]]</td><td>Returns the length of the object, or -1 if not applicable</td></tr>
+<tr><td>[[Nvl       | Computing-Functions-Strings#nvl]]</td>   <td>Return substitute if value is null</td></tr>
 </table>
 <br>
 
@@ -24,7 +24,7 @@ decode(expression, caseValue, returnValue [, caseValue, returnValue] [, default]
 #### Output
  Result value with type as `returnValue` or `default`
 #### Remark
-If expression is a Collection, then then comparacion will running for every values in collection and result will be a collection.
+If expression is a Collection, then comparison will run for every value in collection and result will be a collection.
 #### Examples
 ```java
 Map<String, Object> testValues = new LinkedHashMap<>();

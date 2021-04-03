@@ -1,9 +1,9 @@
 These functions take a collection as a parameter and perform some calculations by it.
 
 <table>
-<tr><td>[[Count | Functions-for-Collections#count]]</td><td>Calc count not null values in path</td></tr>
-<tr><td>[[Max   | Functions-for-Collections#max]]</td><td>Detect max value</td></tr>
-<tr><td>[[Min   | Functions-for-Collections#min]]</td><td>Detect minimal value</td></tr>
+<tr><td>[[Count | Computing-Functions-ForCollections#count]]</td><td>Calc count not null values in path</td></tr>
+<tr><td>[[Max   | Computing-Functions-ForCollections#max]]</td><td>Detect max value</td></tr>
+<tr><td>[[Min   | Computing-Functions-ForCollections#min]]</td><td>Detect minimal value</td></tr>
 </table>
 
 ## <a name="count"></a>Count

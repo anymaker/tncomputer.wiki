@@ -1,19 +1,19 @@
 
 <table>
-<tr><td>[[AddDays    | Datetime-Functions#add]]</td><td>Adds or subtracts the specified number of days</td></tr>
-<tr><td>[[AddHours   | Datetime-Functions#add]]</td><td>Adds or subtracts a specified number of hours</td></tr>
-<tr><td>[[AddMinutes | Datetime-Functions#add]]</td><td>Adds or subtracts the specified number of minutes</td></tr>
-<tr><td>[[AddMonths  | Datetime-Functions#add]]</td><td>Adds or subtracts a specified number of months</td></tr>
-<tr><td>[[AddSeconds | Datetime-Functions#add]]</td><td>Adds or subtracts a specified number of seconds</td></tr>
-<tr><td>[[AddWeeks   | Datetime-Functions#add]]</td><td>Adds or subtracts a specified number of weeks</td></tr>
-<tr><td>[[AddYears   | Datetime-Functions#add]]</td><td>Adds or subtracts a specified number of years</td></tr>
-<tr><td>[[DateToStr  | Datetime-Functions#datetostr]]</td><td>Convert java.util.Date to string with format</td></tr>
-<tr><td>[[LastDayInMonth | Datetime-Functions#lastday]]</td><td>Returns the last day of the month</td></tr>
-<tr><td>[[LastDayInYear  | Datetime-Functions#lastday]]</td><td>Returns the last day of the year</td></tr>
-<tr><td>[[SysDate    | Datetime-Functions#systime]]</td><td>Returns the current date without time, that is, the time will always be 00:00:00</td></tr>
-<tr><td>[[SysTime    | Datetime-Functions#systime]]</td><td>Returns the current datetime</td></tr>
-<tr><td>[[ToDate     | Datetime-Functions#datetostr]]</td><td>Converts a string with format to java.util.Date</td></tr>
-<tr><td>[[ToTimeZone | Datetime-Functions#totimezone]]</td><td>Converts a date to a different time zone</td></tr>
+<tr><td>[[AddDays        | Computing-Functions-Datetime#add]]</td>       <td>Adds or subtracts the specified number of days</td></tr>
+<tr><td>[[AddHours       | Computing-Functions-Datetime#add]]</td>       <td>Adds or subtracts a specified number of hours</td></tr>
+<tr><td>[[AddMinutes     | Computing-Functions-Datetime#add]]</td>       <td>Adds or subtracts the specified number of minutes</td></tr>
+<tr><td>[[AddMonths      | Computing-Functions-Datetime#add]]</td>       <td>Adds or subtracts a specified number of months</td></tr>
+<tr><td>[[AddSeconds     | Computing-Functions-Datetime#add]]</td>       <td>Adds or subtracts a specified number of seconds</td></tr>
+<tr><td>[[AddWeeks       | Computing-Functions-Datetime#add]]</td>       <td>Adds or subtracts a specified number of weeks</td></tr>
+<tr><td>[[AddYears       | Computing-Functions-Datetime#add]]</td>       <td>Adds or subtracts a specified number of years</td></tr>
+<tr><td>[[DateToStr      | Computing-Functions-Datetime#datetostr]]</td> <td>Convert java.util.Date to string with format</td></tr>
+<tr><td>[[LastDayInMonth | Computing-Functions-Datetime#lastday]]</td>   <td>Returns the last day of the month</td></tr>
+<tr><td>[[LastDayInYear  | Computing-Functions-Datetime#lastday]]</td>   <td>Returns the last day of the year</td></tr>
+<tr><td>[[SysDate        | Computing-Functions-Datetime#systime]]</td>   <td>Returns the current date without time, that is, the time will always be 00:00:00</td></tr>
+<tr><td>[[SysTime        | Computing-Functions-Datetime#systime]]</td>   <td>Returns the current datetime</td></tr>
+<tr><td>[[ToDate         | Computing-Functions-Datetime#datetostr]]</td> <td>Converts a string with format to java.util.Date</td></tr>
+<tr><td>[[ToTimeZone     | Computing-Functions-Datetime#totimezone]]</td><td>Converts a date to a different time zone</td></tr>
 </table>
 
 ## <a name="add">Add DateTime Component
