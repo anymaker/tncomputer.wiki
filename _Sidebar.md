@@ -15,7 +15,7 @@
           <li>[[String Functions    | Computing-Functions-Strings]]</li>
         </ul>
       </li>
-      <li>Add Own Function</li>
+      <li>[[Add Own Function    | Computing-Functions-AddOwnFunction]]</li>
       <li>Known Types</li>
       <li>Add Own Type</li>
       <li>Data conversion</li>
