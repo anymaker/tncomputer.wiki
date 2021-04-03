@@ -2,7 +2,7 @@ This functions working into collection for each row.
 
 <table>
 <tr><td>[[Distinct | Computing-Functions-IntoCollection#distinct]]</td> <td>Return true if this row is encountered for the first time</td></tr>
-<tr><td>[[First    | Computing-Functions-IntoCollection#firsr]]</td>    <td>Return true is current row is first</td></tr>
+<tr><td>[[First    | Computing-Functions-IntoCollection#first]]</td>    <td>Return true is current row is first</td></tr>
 <tr><td>[[Last     | Computing-Functions-IntoCollection#last]]</td>     <td>Return true is current row is last</td></tr>
 <tr><td>[[MaxInRows| Computing-Functions-IntoCollection#maxinrows]]</td><td>Detect max value in path by all rows</td></tr>
 <tr><td>[[RowNum   | Computing-Functions-IntoCollection#rownum]]</td>   <td>Return number of current row in collection. Starting from 0.</td></tr>
