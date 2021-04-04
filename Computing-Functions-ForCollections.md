@@ -84,7 +84,7 @@ assertEquals(1, min);
  <br>
 
 ## <a name="sublist"></a> SubList
-Returning a subarray from an incoming array. /
+Returning a subarray from an incoming array. \
 Subarray, starts with `indexFrom` and ends with `indexTo`.
 By default `indexFrom` and `indexTo` are included in the subarray
 ### Syntax
@@ -129,7 +129,7 @@ assertEquals("[]", engine.calc(new Formula("subList( (1,2,3,4,5), 100, 100)")).t
 
 
 ## <a name="trimto"></a> TrimTo
-Removes all values from the array, starting from the beginning and ending with the given value `firstValue`. /
+Removes all values from the array, starting from the beginning and ending with the given value `firstValue`. \
 The optional `leaveFirstValue` parameter allows you to leave the specified value `firstValue` in the array. 
 By default, it is `true`.
 ### Syntax
