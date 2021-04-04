@@ -19,7 +19,7 @@ In the created class, you need to implement the `run` method. This method will p
      * Invoke function to execution
      *
      * @param calculator  Calculator for executing or type conversion
-     * @param params      Other params
+     * @param params      Incoming params
      * @param paramValues Prepared values of parameters
      * @param ctx         Data for calculating
      * @return Result of execution function
@@ -29,9 +29,9 @@ In the created class, you need to implement the `run` method. This method will p
     ...
 ```
 The parameter `calculator` will contain the current calculator that executes this request. \
+The parameter `params` will contain all input values passed to the function, in a raw type as it is. You must calculate these parameters to get their values. \
 The parameter `paramValues` will contain the values of the configured input parameters, cast to the requested type.
 For setting parameters, see p. 3. \
-The parameter `params` will contain all input values passed to the function, in a raw type as it is. \
 The parameter `ctx` will contain the execution context.
 
 If an object containing a list of values arrives at the calculator input,

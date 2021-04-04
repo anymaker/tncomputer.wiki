@@ -8,11 +8,13 @@
 <tr><td>[[False|Computing-Functions-StaticValues#false]]</td><td>Return boolean value 'false'</td></tr>
 </table>
 
-## Functions for Collections
 <table>
-<tr><td>[[Count | Computing-Functions-ForCollections#count]]</td><td>Calc count not null values in path</td></tr>
-<tr><td>[[Max   | Computing-Functions-ForCollections#max]]</td><td>Detect max value</td></tr>
-<tr><td>[[Min   | Computing-Functions-ForCollections#min]]</td><td>Detect minimal value</td></tr>
+<tr><td>[[Count       | Computing-Functions-ForCollections#count]]</td>    <td>Calc count not null values in path</td></tr>
+<tr><td>[[Max         | Computing-Functions-ForCollections#max]]</td>      <td>Detect max value</td></tr>
+<tr><td>[[Min         | Computing-Functions-ForCollections#min]]</td>      <td>Detect minimal value</td></tr>
+<tr><td>[[SubList     | Computing-Functions-ForCollections#sublist]]</td>  <td>Returning a subarray from an incoming array</td></tr>
+<tr><td>[[TrimTo      | Computing-Functions-ForCollections#trimto]]</td>   <td>Removes all values from the array, starting from the beginning and ending with the given value</td></tr>
+<tr><td>[[TrimAfter   | Computing-Functions-ForCollections#trimafter]]</td><td>Removes all values from the array from the given value `lastValue` to the end</td></tr>
 </table>
 
 ## Functions Working Into Collection For Each Row

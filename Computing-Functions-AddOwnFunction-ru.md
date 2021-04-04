@@ -19,7 +19,7 @@
      * Invoke function to execution
      *
      * @param calculator  Calculator for executing or type conversion
-     * @param params      Other params
+     * @param params      Incoming params
      * @param paramValues Prepared values of parameters
      * @param ctx         Data for calculating
      * @return Result of execution function
@@ -30,8 +30,8 @@
 ```
 В параметре `calculator` придёт текущий калькулятор, который выполняет запрос. \
 В параметре `paramValues` придут значения настроенных входящие параметров, приведённые к запрашиваемому типу.
+В параметре `params` придут все входящие значения переданные в функцию. В сыром виде как есть. Для получения значений из этих параметров необходимо произвести расчёт. \
 Про настройку параметров смотрите в п.3 \
-В параметре `params` придут все входящие значения переданные в функцию. В сыром виде как есть. \
 В параметре `ctx` придёт контекст выполнения.
 
 Если на вход калькулятора поступает объект содержащий список значений,
