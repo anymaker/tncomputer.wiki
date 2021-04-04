@@ -110,18 +110,18 @@ Type: java.util.List \
 Subarray.
 ### Examples
 ```java
-assertEquals("[2, 3, 4]",       engine.calc(new Formula("subList((1,2,3,4,5), 1, 3)")).toString());
-assertEquals("[1, 2, 3, 4, 5]", engine.calc(new Formula("subList((1,2,3,4,5), 0, 4)")).toString());
-assertEquals("[5]",             engine.calc(new Formula("subList((1,2,3,4,5), 100, 4)")).toString());
-assertEquals("[2, 3, 4, 5]",    engine.calc(new Formula("subList((1,2,3,4,5), -3, 4)")).toString());
-assertEquals("[1, 2, 3, 4, 5]", engine.calc(new Formula("subList((1,2,3,4,5), -100, 4)")).toString());
-assertEquals("[2, 3, 4, 5]",    engine.calc(new Formula("subList((1,2,3,4,5), 1, 40)")).toString());
-assertEquals("[1, 2]",          engine.calc(new Formula("subList((1,2,3,4,5), 1, 0)")).toString());
-assertEquals("[2, 3, 4]",       engine.calc(new Formula("subList((1,2,3,4,5), 1, -1)")).toString());
-assertEquals("[1, 2]",          engine.calc(new Formula("subList((1,2,3,4,5), 1, -100)")).toString());
-assertEquals("[]", engine.calc(new Formula("subList(null, 1, 3)")).toString());
-assertEquals("[]", engine.calc(new Formula("subList(toList(), 1, 3)")).toString());
-assertEquals("[]", engine.calc(new Formula("subList((1,2,3,4,5), 100, 100)")).toString());
+assertEquals("[2, 3, 4]",       engine.calc(new Formula("subList( (1,2,3,4,5), 1,    3   )")).toString());
+assertEquals("[1, 2, 3, 4, 5]", engine.calc(new Formula("subList( (1,2,3,4,5), 0,    4   )")).toString());
+assertEquals("[5]",             engine.calc(new Formula("subList( (1,2,3,4,5), 100,  4   )")).toString());
+assertEquals("[2, 3, 4, 5]",    engine.calc(new Formula("subList( (1,2,3,4,5), -3,   4   )")).toString());
+assertEquals("[1, 2, 3, 4, 5]", engine.calc(new Formula("subList( (1,2,3,4,5), -100, 4   )")).toString());
+assertEquals("[2, 3, 4, 5]",    engine.calc(new Formula("subList( (1,2,3,4,5), 1,    40  )")).toString());
+assertEquals("[1, 2]",          engine.calc(new Formula("subList( (1,2,3,4,5), 1,    0   )")).toString());
+assertEquals("[2, 3, 4]",       engine.calc(new Formula("subList( (1,2,3,4,5), 1,    -1  )")).toString());
+assertEquals("[1, 2]",          engine.calc(new Formula("subList( (1,2,3,4,5), 1,    -100)")).toString());
+assertEquals("[]", engine.calc(new Formula("subList( null,        1,   3  )")).toString());
+assertEquals("[]", engine.calc(new Formula("subList( toList(),    1,   3  )")).toString());
+assertEquals("[]", engine.calc(new Formula("subList( (1,2,3,4,5), 100, 100)")).toString());
 ```
 <br>
 
@@ -150,17 +150,17 @@ Type: java.util.List \
 Trimmed array.
 ### Examples
 ```java
-assertEquals("[3, 4, 5]",       engine.calc(new Formula("trimTo((1,2,3,4,5), 3)")).toString());
-assertEquals("[4, 5]",          engine.calc(new Formula("trimTo((1,2,3,4,5), 3, false)")).toString());
+assertEquals("[3, 4, 5]",       engine.calc(new Formula("trimTo( (1,2,3,4,5), 3       )")).toString());
+assertEquals("[4, 5]",          engine.calc(new Formula("trimTo( (1,2,3,4,5), 3, false)")).toString());
 
-assertEquals("[]",              engine.calc(new Formula("trimTo((1,2,3,4,5), 6)")).toString());
-assertEquals("[1, 2, 3, 4, 5]", engine.calc(new Formula("trimTo((1,2,3,4,5), 1)")).toString());
+assertEquals("[]",              engine.calc(new Formula("trimTo( (1,2,3,4,5), 6       )")).toString());
+assertEquals("[1, 2, 3, 4, 5]", engine.calc(new Formula("trimTo( (1,2,3,4,5), 1       )")).toString());
 
-assertEquals("[5]",             engine.calc(new Formula("trimTo((1,2,3,4,5), 5)")).toString());
-assertEquals("[]",              engine.calc(new Formula("trimTo((1,2,3,4,5), 5, false)")).toString());
+assertEquals("[5]",             engine.calc(new Formula("trimTo( (1,2,3,4,5), 5       )")).toString());
+assertEquals("[]",              engine.calc(new Formula("trimTo( (1,2,3,4,5), 5, false)")).toString());
 
-assertEquals("[]",              engine.calc(new Formula("trimTo((1,2,3,4,5), null)")).toString());
-assertEquals("[]",              engine.calc(new Formula("trimTo(null, 5)")).toString());
+assertEquals("[]",              engine.calc(new Formula("trimTo( (1,2,3,4,5), null    )")).toString());
+assertEquals("[]",              engine.calc(new Formula("trimTo( null,        5       )")).toString());
 ```
 <br>
 
@@ -189,19 +189,19 @@ Type: java.util.List \
 Trimmed array.
 ### Examples
 ```java
-assertEquals("[1, 2, 3]",       engine.calc(new Formula("trimAfter((1,2,3,4,5), 3)")).toString());
-assertEquals("[1, 2]",          engine.calc(new Formula("trimAfter((1,2,3,4,5), 3, false)")).toString());
+assertEquals("[1, 2, 3]",       engine.calc(new Formula("trimAfter( (1,2,3,4,5), 3       )")).toString());
+assertEquals("[1, 2]",          engine.calc(new Formula("trimAfter( (1,2,3,4,5), 3, false)")).toString());
 
-assertEquals("[]",              engine.calc(new Formula("trimAfter((1,2,3,4,5), 6)")).toString());
-assertEquals("[]",              engine.calc(new Formula("trimAfter((1,2,3,4,5), 6, false)")).toString());
+assertEquals("[]",              engine.calc(new Formula("trimAfter( (1,2,3,4,5), 6       )")).toString());
+assertEquals("[]",              engine.calc(new Formula("trimAfter( (1,2,3,4,5), 6, false)")).toString());
 
-assertEquals("[1]",             engine.calc(new Formula("trimAfter((1,2,3,4,5), 1)")).toString());
-assertEquals("[]",              engine.calc(new Formula("trimAfter((1,2,3,4,5), 1, false)")).toString());
+assertEquals("[1]",             engine.calc(new Formula("trimAfter( (1,2,3,4,5), 1       )")).toString());
+assertEquals("[]",              engine.calc(new Formula("trimAfter( (1,2,3,4,5), 1, false)")).toString());
 
-assertEquals("[1, 2, 3, 4, 5]", engine.calc(new Formula("trimAfter((1,2,3,4,5), 5)")).toString());
-assertEquals("[1, 2, 3, 4]",    engine.calc(new Formula("trimAfter((1,2,3,4,5), 5, false)")).toString());
+assertEquals("[1, 2, 3, 4, 5]", engine.calc(new Formula("trimAfter( (1,2,3,4,5), 5       )")).toString());
+assertEquals("[1, 2, 3, 4]",    engine.calc(new Formula("trimAfter( (1,2,3,4,5), 5, false)")).toString());
 
-assertEquals("[]",              engine.calc(new Formula("trimAfter((1,2,3,4,5), null)")).toString());
-assertEquals("[]",              engine.calc(new Formula("trimAfter(null, 5)")).toString());
+assertEquals("[]",              engine.calc(new Formula("trimAfter( (1,2,3,4,5), null    )")).toString());
+assertEquals("[]",              engine.calc(new Formula("trimAfter( null,        5       )")).toString());
 ```
 <br>
