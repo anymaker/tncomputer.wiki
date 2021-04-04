@@ -35,7 +35,7 @@ charAt(string, position)
 ```
 #### Incoming parameters
 <table>
-<tr><th>Parameter Name</th><th>Type</th>  <th>require</th><th>Description</th>                                                                   <th>Default Value</th></tr>
+<tr><th>Parameter Name</th><th>Type</th>  <th>Require</th><th>Description</th>                                                                   <th>Default Value</th></tr>
 <tr><td>string</td>        <td>String</td><td>Yes</td>    <td>The incoming string from which to extract the character at the given position.</td><td></td>             </tr>
 <tr><td>position</td>      <td>int</td>   <td>Yes</td>    <td>The position at which the desired character is located.</td>                       <td></td>             </tr>
 </table>
@@ -61,7 +61,7 @@ endsWith(string, suffix)
 ```
 #### Incoming parameters
 <table>
-<tr><th>Parameter Name</th><th>Type</th>  <th>require</th><th>Description</th>            <th>Default Value</th></tr>
+<tr><th>Parameter Name</th><th>Type</th>  <th>Require</th><th>Description</th>            <th>Default Value</th></tr>
 <tr><td>string</td>        <td>String</td><td>Yes</td>    <td>Incoming string to test</td><td></td>             </tr>
 <tr><td>suffix</td>        <td>String</td><td>Yes</td>    <td>suffix</td>                 <td></td>             </tr>
 </table>
@@ -89,7 +89,7 @@ extractDigits(string)
 ```
 #### Incoming parameters
 <table>
-<tr><th>Parameter Name</th><th>Type</th>  <th>require</th><th>Description</th>    <th>Default Value</th></tr>
+<tr><th>Parameter Name</th><th>Type</th>  <th>Require</th><th>Description</th>    <th>Default Value</th></tr>
 <tr><td>string</td>        <td>String</td><td>Yes</td>    <td>Incoming string</td><td>null</td>         </tr>
 </table>
 
@@ -119,7 +119,7 @@ format(value, mask, digitHolder, signHolder)
 ```
 #### Incoming parameters
 <table>
-<tr><th>Parameter Name</th><th>Type</th>  <th>require</th><th>Description</th>             <th>Default Value</th></tr>
+<tr><th>Parameter Name</th><th>Type</th>  <th>Require</th><th>Description</th>             <th>Default Value</th></tr>
 <tr><td>value</td>         <td>String</td><td>Yes</td>    <td>Incoming value to format</td><td></td>             </tr>
 <tr><td>mask</td>          <td>String</td><td>Yes</td>    <td>Mask to format</td>          <td></td>             </tr>
 <tr><td>digitHolder</td>   <td>String</td><td>No</td>     <td>Sign holder</td>             <td>'S'</td>          </tr>
@@ -148,7 +148,7 @@ indexOf(string, substring)
 ```
 #### Incoming parameters
 <table>
-<tr><th>Parameter Name</th><th>Type</th>  <th>require</th><th>Description</th>                                    <th>Default Value</th></tr>
+<tr><th>Parameter Name</th><th>Type</th>  <th>Require</th><th>Description</th>                                    <th>Default Value</th></tr>
 <tr><td>string</td>        <td>String</td><td>Yes</td>    <td>Incoming string</td>                                <td></td>             </tr>
 <tr><td>substring</td>     <td>String</td><td>Yes</td>    <td>A substring to search for in an incoming string</td><td></td>             </tr>
 </table>
@@ -183,7 +183,7 @@ isBlank(string)
 ```
 #### Incoming parameters
 <table>
-<tr><th>Parameter Name</th><th>Type</th>  <th>require</th><th>Description</th>    <th>Default Value</th></tr>
+<tr><th>Parameter Name</th><th>Type</th>  <th>Require</th><th>Description</th>    <th>Default Value</th></tr>
 <tr><td>string</td>        <td>String</td><td>Yes</td>    <td>Incoming string</td><td>null</td>         </tr>
 </table>
 
@@ -217,7 +217,7 @@ isEmpty(string)
 ```
 #### Incoming parameters
 <table>
-<tr><th>Parameter Name</th><th>Type</th>  <th>require</th><th>Description</th>    <th>Default Value</th></tr>
+<tr><th>Parameter Name</th><th>Type</th>  <th>Require</th><th>Description</th>    <th>Default Value</th></tr>
 <tr><td>string</td>        <td>String</td><td>Yes</td>    <td>Incoming string</td><td>null</td>         </tr>
 </table>
 
@@ -255,7 +255,7 @@ like(string, template)
 ```
 #### Incoming parameters
 <table>
-<tr><th>Parameter Name</th><th>Type</th>  <th>require</th><th>Description</th>                                              <th>Default Value</th></tr>
+<tr><th>Parameter Name</th><th>Type</th>  <th>Require</th><th>Description</th>                                              <th>Default Value</th></tr>
 <tr><td>string</td>        <td>String</td><td>Yes</td>    <td>The incoming string to test.</td>                             <td></td>             </tr>
 <tr><td>template</td>      <td>String</td><td>Yes</td>    <td>expression, where<br>
                                                               character '_' substitute any one characters<br>
@@ -283,7 +283,7 @@ likeRegexp(string, template)
 ```
 #### Incoming parameters
 <table>
-<tr><th>Parameter Name</th><th>Type</th>  <th>require</th><th>Description</th>                                              <th>Default Value</th></tr>
+<tr><th>Parameter Name</th><th>Type</th>  <th>Require</th><th>Description</th>                                              <th>Default Value</th></tr>
 <tr><td>string</td>        <td>String</td><td>Yes</td>    <td>The incoming string to test</td>                             <td></td>             </tr>
 <tr><td>template</td>      <td>String</td><td>Yes</td>    <td>regexp expression</td><td></td>             </tr>
 </table>
@@ -309,7 +309,7 @@ ltrim(string)
 ```
 #### Incoming parameters
 <table>
-<tr><th>Parameter Name</th><th>Type</th>  <th>require</th><th>Description</th>    <th>Default Value</th></tr>
+<tr><th>Parameter Name</th><th>Type</th>  <th>Require</th><th>Description</th>    <th>Default Value</th></tr>
 <tr><td>string</td>        <td>String</td><td>Yes</td>    <td>Incoming string</td><td>null</td>         </tr>
 </table>
 
@@ -347,7 +347,7 @@ normalizeSpaces(string)
 ```
 #### Incoming parameters
 <table>
-<tr><th>Parameter Name</th><th>Type</th>  <th>require</th><th>Description</th>    <th>Default Value</th></tr>
+<tr><th>Parameter Name</th><th>Type</th>  <th>Require</th><th>Description</th>    <th>Default Value</th></tr>
 <tr><td>string</td>        <td>String</td><td>Yes</td>    <td>Incoming string</td><td>null</td>         </tr>
 </table>
 
@@ -377,7 +377,7 @@ padLeft(string, quantity, sample)
 ```
 #### Incoming parameters
 <table>
-<tr><th>Parameter Name</th><th>Type</th>  <th>require</th><th>Description</th>                                       <th>Default Value</th></tr>
+<tr><th>Parameter Name</th><th>Type</th>  <th>Require</th><th>Description</th>                                       <th>Default Value</th></tr>
 <tr><td>string</td>        <td>String</td><td>Yes</td>    <td>Incoming string</td>                                   <td>null</td>         </tr>
 <tr><td>quantity</td>      <td>int</td>   <td>Yes</td>    <td>Total length of the string after adding characters</td><td>null</td>         </tr>
 <tr><td>sample</td>        <td>String</td><td>Yes</td>    <td>Added symbols</td>                                     <td>null</td>         </tr>
@@ -409,7 +409,7 @@ padRight(string, quantity, sample)
 ```
 #### Incoming parameters
 <table>
-<tr><th>Parameter Name</th><th>Type</th>  <th>require</th><th>Description</th>                                       <th>Default Value</th></tr>
+<tr><th>Parameter Name</th><th>Type</th>  <th>Require</th><th>Description</th>                                       <th>Default Value</th></tr>
 <tr><td>string</td>        <td>String</td><td>Yes</td>    <td>Incoming string</td>                                   <td>null</td>         </tr>
 <tr><td>quantity</td>      <td>int</td>   <td>Yes</td>    <td>Total length of the string after adding characters</td><td>null</td>         </tr>
 <tr><td>sample</td>        <td>String</td><td>Yes</td>    <td>Added symbols</td>                                     <td>null</td>         </tr>
@@ -441,7 +441,7 @@ removeSpaces(string)
 ```
 #### Incoming parameters
 <table>
-<tr><th>Parameter Name</th><th>Type</th>  <th>require</th><th>Description</th>    <th>Default Value</th></tr>
+<tr><th>Parameter Name</th><th>Type</th>  <th>Require</th><th>Description</th>    <th>Default Value</th></tr>
 <tr><td>string</td>        <td>String</td><td>Yes</td>    <td>Incoming string</td><td>null</td>         </tr>
 </table>
 
@@ -467,7 +467,7 @@ removeWhitespaces(string)
 ```
 #### Incoming parameters
 <table>
-<tr><th>Parameter Name</th><th>Type</th>  <th>require</th><th>Description</th>    <th>Default Value</th></tr>
+<tr><th>Parameter Name</th><th>Type</th>  <th>Require</th><th>Description</th>    <th>Default Value</th></tr>
 <tr><td>string</td>        <td>String</td><td>Yes</td>    <td>Incoming string</td><td>null</td>         </tr>
 </table>
 
@@ -493,7 +493,7 @@ padRight(string, oldString, newString)
 ```
 #### Incoming parameters
 <table>
-<tr><th>Parameter Name</th><th>Type</th>  <th>require</th><th>Description</th>    <th>Default Value</th></tr>
+<tr><th>Parameter Name</th><th>Type</th>  <th>Require</th><th>Description</th>    <th>Default Value</th></tr>
 <tr><td>string</td>        <td>String</td><td>Yes</td>    <td>Incoming string</td><td>null</td>         </tr>
 <tr><td>oldString</td>     <td>String</td><td>Yes</td>    <td>The old string</td> <td>null</td>         </tr>
 <tr><td>newString</td>     <td>String</td><td>Yes</td>    <td>The new string</td> <td>null</td>         </tr>
@@ -521,7 +521,7 @@ rtrim(string)
 ```
 #### Incoming parameters
 <table>
-<tr><th>Parameter Name</th><th>Type</th>  <th>require</th><th>Description</th>    <th>Default Value</th></tr>
+<tr><th>Parameter Name</th><th>Type</th>  <th>Require</th><th>Description</th>    <th>Default Value</th></tr>
 <tr><td>string</td>        <td>String</td><td>Yes</td>    <td>Incoming string</td><td>null</td>         </tr>
 </table>
 
@@ -547,7 +547,7 @@ startsWith(string, prefix)
 ```
 #### Incoming parameters
 <table>
-<tr><th>Parameter Name</th><th>Type</th>  <th>require</th><th>Description</th>            <th>Default Value</th></tr>
+<tr><th>Parameter Name</th><th>Type</th>  <th>Require</th><th>Description</th>            <th>Default Value</th></tr>
 <tr><td>string</td>        <td>String</td><td>Yes</td>    <td>Incoming string to test</td><td></td>             </tr>
 <tr><td>prefix</td>        <td>String</td><td>Yes</td>    <td>Prefix</td>                 <td></td>             </tr>
 </table>
@@ -580,7 +580,7 @@ substring(string, start, length)
 ```
 #### Incoming parameters
 <table>
-<tr><th>Parameter Name</th><th>Type</th>  <th>require</th><th>Description</th>        <th>Default Value</th></tr>
+<tr><th>Parameter Name</th><th>Type</th>  <th>Require</th><th>Description</th>        <th>Default Value</th></tr>
 <tr><td>string</td>        <td>String</td><td>Yes</td>    <td>The incoming string</td><td></td>             </tr>
 <tr><td>start</td>         <td>int</td>   <td>Yes</td>    <td>The start position</td> <td></td>             </tr>
 <tr><td>length</td>        <td>int</td>   <td>Yes</td>    <td>Length of substring</td><td></td>             </tr>
@@ -640,7 +640,7 @@ toString(string)
 ```
 #### Incoming parameters
 <table>
-<tr><th>Parameter Name</th><th>Type</th>  <th>require</th><th>Description</th>    <th>Default Value</th></tr>
+<tr><th>Parameter Name</th><th>Type</th>  <th>Require</th><th>Description</th>    <th>Default Value</th></tr>
 <tr><td>string</td>        <td>String</td><td>Yes</td>    <td>Incoming string</td><td>null</td>         </tr>
 </table>
 
@@ -660,7 +660,7 @@ trim(string)
 ```
 #### Incoming parameters
 <table>
-<tr><th>Parameter Name</th><th>Type</th>  <th>require</th><th>Description</th>    <th>Default Value</th></tr>
+<tr><th>Parameter Name</th><th>Type</th>  <th>Require</th><th>Description</th>    <th>Default Value</th></tr>
 <tr><td>string</td>        <td>String</td><td>Yes</td>    <td>Incoming string</td><td>null</td>         </tr>
 </table>
 
@@ -686,7 +686,7 @@ trimToNull(string)
 ```
 #### Incoming parameters
 <table>
-<tr><th>Parameter Name</th><th>Type</th>  <th>require</th><th>Description</th>    <th>Default Value</th></tr>
+<tr><th>Parameter Name</th><th>Type</th>  <th>Require</th><th>Description</th>    <th>Default Value</th></tr>
 <tr><td>string</td>        <td>String</td><td>Yes</td>    <td>Incoming string</td><td>null</td>         </tr>
 </table>
 
