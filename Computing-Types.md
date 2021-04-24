@@ -6,7 +6,7 @@ You usually don't need to worry about this. Conversion is performed automaticall
 As example String 'Yes' can be converted to Boolean `true`. \
 For work on converting values - responsible are Types. 
 
-You can also use a type converter without formulas. \
+You can also use a type converter without formulas.
 ```java
 ObjCalcEngine engine = new ObjCalcEngine();
 long value = engine.toType(long.class, object);
