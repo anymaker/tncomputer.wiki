@@ -7,6 +7,7 @@
       <li>[[Own Value Extraction | Computing-OwnValueExtractionMethod]]</li>
       <li>[[Functions            | Computing-Functions]]
         <ul>
+          <li>[[Add Own Function    | Computing-Functions-AddOwnFunction]]</li>
           <li>[[Static Values       | Computing-Functions-StaticValues]]</li>
           <li>[[For Collections     | Computing-Functions-ForCollections]]</li>
           <li>[[Into Collection     | Computing-Functions-IntoCollection]]</li>
@@ -15,7 +16,7 @@
           <li>[[String Functions    | Computing-Functions-Strings]]</li>
         </ul>
       </li>
-      <li>[[Add Own Function    | Computing-Functions-AddOwnFunction]]</li>
+      <li>[[What is Type    | Computing-Types]]</li>
       <li>Known Types</li>
       <li>Add Own Type</li>
       <li>Data conversion</li>
